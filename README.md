@@ -21,6 +21,8 @@ Weather data refreshes automatically once per hour via GitHub Actions `schedule`
 
 Once complete, the workflow saves the updated `web/weather.json` in the repo and publishes the refreshed site to GitHub Pages.
 
+> **Important (60-Day GitHub Actions Schedule Limit):** GitHub automatically disables scheduled workflows in public repositories after 60 days without repository activity (and bot commits via `GITHUB_TOKEN` may not always count toward resetting that timer). Make sure to push a commit at least every **59 days** (for example, `git commit --allow-empty -m "chore: keep scheduled workflow active" && git push`) so the hourly cron continues running. If it is ever paused, re-enable it under **Actions → Update Weather Data → Enable workflow**.
+
 ## Local Development
 
 ```bash
