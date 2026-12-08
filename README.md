@@ -1,1 +1,54 @@
-Initial Setup
+# Odenton, MD (ZIP 21113) Weather Page
+
+Static single-ZIP-code weather page for Odenton, MD (`21113`) powered by the National Weather Service (`api.weather.gov`), GitHub Actions, and GitHub Pages.
+
+**Live site:** <https://sigfriedjk.github.io/weather-21113/>
+
+## How It Works
+
+- **Data Fetcher (`scripts/fetch-weather.mjs`)** — Zero-dependency Node.js script that fetches NWS `/points` metadata, 7-day forecast, 72-hour hourly forecast, nearest station observation (converting °C to °F and wind to mph), and active alerts for `39.0545, -76.7152`, then writes normalized JSON to `web/weather.json`.
+- **Static Frontend (`web/index.html`)** — Self-contained HTML/CSS/JS page that loads `./weather.json` directly from GitHub Pages with active alert banners, current conditions, expandable 7-day forecast, and filterable 72-hour hourly chart and table.
+- **Manual Refresh & Publish (`.github/workflows/update-weather.yml`)** — Run manually via **Actions → Update Weather Data → Run workflow**. It fetches fresh NWS data, commits `web/weather.json` to the repository, and deploys `web/` to GitHub Pages.
+- **UI Auto-Deploy (`.github/workflows/deploy-pages.yml`)** — Automatically redeploys `web/` to GitHub Pages when `web/index.html` is updated on `main`.
+
+## Updating Weather Data
+
+1. Open the **Actions** tab in GitHub.
+2. Select **Update Weather Data**.
+3. Click **Run workflow** → **Run workflow**.
+
+Once complete, the workflow saves the updated `web/weather.json` in the repo and publishes the refreshed site to GitHub Pages.
+
+### Enabling Automatic Hourly Updates Later
+
+Uncomment the `schedule` block in `.github/workflows/update-weather.yml`:
+
+```yaml
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 * * * *"
+```
+
+## Local Development
+
+```bash
+# Run unit tests
+npm test
+
+# Pull fresh NWS data into web/weather.json locally
+npm run fetch
+
+# Preview the static site locally
+python3 -m http.server 8000 --directory web
+```
+
+### Configuration (Optional Environment Variables)
+
+| Variable | Default | Description |
+| --- | --- | --- |
+| `TARGET_LAT` | `39.0545` | Target latitude |
+| `TARGET_LON` | `-76.7152` | Target longitude |
+| `TARGET_ZIP` | `21113` | Display ZIP code |
+| `NWS_USER_AGENT` | `(weather-21113, https://github.com/sigfriedjk/weather-21113)` | `User-Agent` header sent to `api.weather.gov` (can also be set via GitHub Actions repo variable `NWS_USER_AGENT`) |
+| `OUTPUT_PATH` | `web/weather.json` | Output file path for fetched JSON |
