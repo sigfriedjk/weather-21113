@@ -1,0 +1,64 @@
+name: Update Weather Data
+
+on:
+  workflow_dispatch:
+  # To enable automatic hourly updates later, uncomment the schedule block below:
+  # schedule:
+  #   - cron: "0 * * * *"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch NWS weather data
+        env:
+          NWS_USER_AGENT: ${{ vars.NWS_USER_AGENT }}
+        run: node scripts/fetch-weather.mjs
+
+      - name: Commit and push weather.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/weather.json
+          if git diff --cached --quiet; then
+            echo "No changes to web/weather.json"
+          else
+            git commit -m "chore: update weather.json ($(date -u +'%Y-%m-%dT%H:%M:%SZ'))"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
