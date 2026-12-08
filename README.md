@@ -8,27 +8,18 @@ Static single-ZIP-code weather page for Odenton, MD (`21113`) powered by the Nat
 
 - **Data Fetcher (`scripts/fetch-weather.mjs`)** — Zero-dependency Node.js script that fetches NWS `/points` metadata, 7-day forecast, 72-hour hourly forecast, nearest station observation (converting °C to °F and wind to mph), and active alerts for `39.0545, -76.7152`, then writes normalized JSON to `web/weather.json`.
 - **Static Frontend (`web/index.html`)** — Self-contained HTML/CSS/JS page that loads `./weather.json` directly from GitHub Pages with active alert banners, current conditions, expandable 7-day forecast, and filterable 72-hour hourly chart and table.
-- **Manual Refresh & Publish (`.github/workflows/update-weather.yml`)** — Run manually via **Actions → Update Weather Data → Run workflow**. It fetches fresh NWS data, commits `web/weather.json` to the repository, and deploys `web/` to GitHub Pages.
+- **Scheduled & Manual Refresh (`.github/workflows/update-weather.yml`)** — Runs automatically once an hour (`cron: "0 * * * *"`) and can also be triggered manually via **Actions → Update Weather Data → Run workflow**. It fetches fresh NWS data, commits `web/weather.json` to the repository, and deploys `web/` to GitHub Pages.
 - **UI Auto-Deploy (`.github/workflows/deploy-pages.yml`)** — Automatically redeploys `web/` to GitHub Pages when `web/index.html` is updated on `main`.
 
 ## Updating Weather Data
+
+Weather data refreshes automatically once per hour via GitHub Actions `schedule` (`0 * * * *` UTC). To trigger an immediate refresh manually:
 
 1. Open the **Actions** tab in GitHub.
 2. Select **Update Weather Data**.
 3. Click **Run workflow** → **Run workflow**.
 
 Once complete, the workflow saves the updated `web/weather.json` in the repo and publishes the refreshed site to GitHub Pages.
-
-### Enabling Automatic Hourly Updates Later
-
-Uncomment the `schedule` block in `.github/workflows/update-weather.yml`:
-
-```yaml
-on:
-  workflow_dispatch:
-  schedule:
-    - cron: "0 * * * *"
-```
 
 ## Local Development
 
