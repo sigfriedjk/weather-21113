@@ -5,9 +5,13 @@ import path from "node:path";
 import test from "node:test";
 
 import {
+  computeRadarCropSpec,
+  decodePngRgba,
   degreesToCardinal,
+  encodePngRgba,
   fetchWeatherData,
   normalizeWeatherPayload,
+  stitchAndDownsampleRadar,
   toFahrenheit,
   windToMph,
   writeWeatherFile,
@@ -37,6 +41,66 @@ test("degreesToCardinal maps bearings correctly", () => {
   assert.equal(degreesToCardinal(360), "N");
   assert.equal(degreesToCardinal(-45), "NW");
   assert.equal(degreesToCardinal(null), null);
+});
+
+test("encodePngRgba and decodePngRgba round-trip RGBA pixels", () => {
+  const width = 4;
+  const height = 3;
+  const rgba = new Uint8Array(width * height * 4);
+  for (let i = 0; i < rgba.length; i += 4) {
+    rgba[i] = (i * 13) & 0xff;
+    rgba[i + 1] = (i * 29) & 0xff;
+    rgba[i + 2] = (i * 47) & 0xff;
+    rgba[i + 3] = i % 8 === 0 ? 0 : 210;
+  }
+
+  const encoded = encodePngRgba(rgba, width, height);
+  const decoded = decodePngRgba(encoded);
+  assert.equal(decoded.width, width);
+  assert.equal(decoded.height, height);
+  assert.deepEqual(decoded.data, rgba);
+});
+
+test("computeRadarCropSpec matches baked basemap bounds for Odenton (21113)", () => {
+  const spec = computeRadarCropSpec(39.0545, -76.7152);
+  assert.equal(spec.zoom, 7);
+  assert.equal(spec.tileSize, 512);
+  assert.equal(spec.radiusMiles, 20);
+  assert.equal(spec.halfSpanMiles, 23);
+  assert.ok(Math.abs(spec.bounds.north - 39.38950933076636) < 1e-10);
+  assert.ok(Math.abs(spec.bounds.south - 38.72409045895696) < 1e-10);
+  assert.ok(Math.abs(spec.bounds.west - -77.14599609375) < 1e-10);
+  assert.ok(Math.abs(spec.bounds.east - -76.2890625) < 1e-10);
+  assert.ok(spec.tiles.length >= 1);
+});
+
+test("stitchAndDownsampleRadar computes coverage and peak intensity", () => {
+  const spec = computeRadarCropSpec(39.0545, -76.7152);
+  const tileMap = new Map();
+  for (const t of spec.tiles) {
+    const data = new Uint8Array(spec.tileSize * spec.tileSize * 4);
+    // Fill with heavy RainViewer Universal Blue red/amber pixels
+    for (let i = 0; i < data.length; i += 4) {
+      data[i] = 210;
+      data[i + 1] = 80;
+      data[i + 2] = 40;
+      data[i + 3] = 200;
+    }
+    tileMap.set(`${t.z}/${t.x}/${t.y}`, {
+      width: spec.tileSize,
+      height: spec.tileSize,
+      data,
+    });
+  }
+
+  const wet = stitchAndDownsampleRadar(tileMap, spec, 24);
+  assert.equal(wet.coveragePct, 100);
+  assert.equal(wet.intensity, "heavy");
+
+  const emptyMap = new Map();
+  const dry = stitchAndDownsampleRadar(emptyMap, spec, 24);
+  assert.equal(dry.coveragePct, 0);
+  assert.equal(dry.intensity, "none");
 });
 
 test("normalizeWeatherPayload deduplicates alerts, sorts by severity, and caps hourly at 72", () => {
@@ -127,6 +191,8 @@ test("normalizeWeatherPayload deduplicates alerts, sorts by severity, and caps h
 
   assert.equal(payload.location.zip, "21113");
   assert.equal(payload.location.city, "Odenton");
+  assert.equal(payload.nwsUpdatedAt, "2026-12-08T19:00:00.000Z");
+  assert.equal(payload.radar, null);
   assert.equal(payload.current.stationId, "KBWI");
   assert.equal(payload.current.tempF, 50);
   assert.equal(payload.current.feelsLikeF, 45.5);
@@ -141,8 +207,8 @@ test("normalizeWeatherPayload deduplicates alerts, sorts by severity, and caps h
   assert.equal(payload.hourly.length, 72);
 });
 
-test("fetchWeatherData falls back to next station when nearest lacks temperature", async () => {
-  const responses = {
+function buildMockNwsResponses() {
+  return {
     "https://api.weather.gov/points/39.0545,-76.7152": {
       properties: {
         gridId: "LWX",
@@ -181,6 +247,10 @@ test("fetchWeatherData falls back to next station when nearest lacks temperature
       },
     },
   };
+}
+
+test("fetchWeatherData falls back to next station and degrades gracefully when radar fails", async () => {
+  const responses = buildMockNwsResponses();
 
   const mockFetch = async (url) => {
     const body = responses[url];
@@ -203,6 +273,75 @@ test("fetchWeatherData falls back to next station when nearest lacks temperature
   assert.equal(payload.current.stationId, "KBWI");
   assert.equal(payload.current.tempF, 41);
   assert.equal(payload.current.description, "Mostly Cloudy");
+  assert.equal(payload.radar.provider, "RainViewer");
+  assert.equal(payload.radar.available, false);
+  assert.deepEqual(payload.radar.frames, []);
+});
+
+test("fetchWeatherData populates RainViewer radar frames alongside NWS data", async () => {
+  const responses = buildMockNwsResponses();
+  const tileRgba = new Uint8Array(512 * 512 * 4);
+  for (let i = 0; i < tileRgba.length; i += 4) {
+    tileRgba[i] = 30;
+    tileRgba[i + 1] = 150;
+    tileRgba[i + 2] = 240;
+    tileRgba[i + 3] = 180;
+  }
+  const tilePng = encodePngRgba(tileRgba, 512, 512);
+
+  const mockFetch = async (url) => {
+    if (url === "https://api.rainviewer.com/public/weather-maps.json") {
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          generated: 1765220000,
+          host: "https://tilecache.rainviewer.com",
+          radar: {
+            past: [
+              { time: 1765219200, path: "/v2/radar/1765219200" },
+              { time: 1765219800, path: "/v2/radar/1765219800" },
+            ],
+          },
+        }),
+      };
+    }
+    if (url.startsWith("https://tilecache.rainviewer.com/v2/radar/")) {
+      return {
+        ok: true,
+        status: 200,
+        arrayBuffer: async () =>
+          tilePng.buffer.slice(tilePng.byteOffset, tilePng.byteOffset + tilePng.byteLength),
+      };
+    }
+    const body = responses[url];
+    if (!body) {
+      return {
+        ok: false,
+        status: 404,
+        statusText: "Not Found",
+        text: async () => "Not Found",
+      };
+    }
+    return {
+      ok: true,
+      status: 200,
+      json: async () => body,
+    };
+  };
+
+  const payload = await fetchWeatherData(mockFetch);
+  assert.equal(payload.radar.available, true);
+  assert.equal(payload.radar.frames.length, 2);
+  assert.equal(payload.radar.sizePx, 96);
+  assert.equal(payload.radar.frames[0].coveragePct, 100);
+  assert.equal(payload.radar.frames[0].intensity, "light");
+  assert.ok(payload.radar.frames[0].imageDataUrl.startsWith("data:image/png;base64,"));
+  const decoded = decodePngRgba(
+    Buffer.from(payload.radar.frames[0].imageDataUrl.split(",")[1], "base64")
+  );
+  assert.equal(decoded.width, 96);
+  assert.equal(decoded.height, 96);
 });
 
 test("writeWeatherFile writes formatted JSON to disk", async () => {
