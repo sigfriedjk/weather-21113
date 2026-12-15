@@ -1834,7 +1834,7 @@
   </main>
 
   <footer class="site-footer">
-    Source: National Weather Service (api.weather.gov), <a href="https://www.rainviewer.com" target="_blank" rel="noopener noreferrer">RainViewer</a> &amp; Map © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors · ZIP 21113 · Updated hourly via GitHub Actions &amp; hosted on GitHub Pages
+    Source: National Weather Service (api.weather.gov), <a href="https://www.rainviewer.com" target="_blank" rel="noopener noreferrer">RainViewer</a> &amp; Map © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors · ZIP 21113 · Updated every 30 min via GitHub Actions &amp; hosted on GitHub Pages
   </footer>
 
   <canvas id="confetti-canvas" class="confetti-canvas" aria-hidden="true" hidden></canvas>
@@ -2710,7 +2710,7 @@
         if (!radar || !radar.available || frames.length === 0 || !radar.bounds) {
           const msg = radar?.error
             ? `Radar imagery temporarily unavailable (${radar.error}).`
-            : "Radar frames are not yet populated in weather.json — they update hourly via GitHub Actions.";
+            : "Radar frames are not yet populated in weather.json — they update every 30 minutes via GitHub Actions.";
           const empty = el("div", "rd-empty", msg);
           empty.style.marginBottom = "10px";
           sec.appendChild(empty);
