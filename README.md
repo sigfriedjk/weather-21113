@@ -1,14 +1,14 @@
 # Odenton, MD (ZIP 21113) Weather Page
 
-Static single-ZIP-code weather page for Odenton, MD (`21113`) powered by the National Weather Service (`api.weather.gov`), GitHub Actions, and GitHub Pages.
+Static single-ZIP-code weather page for Odenton, MD (`21113`) powered by the National Weather Service (`api.weather.gov`), RainViewer (`api.rainviewer.com`), GitHub Actions, and GitHub Pages.
 
 **Live site:** <https://sigfriedjk.github.io/weather-21113/>
 
 ## How It Works
 
-- **Data Fetcher (`scripts/fetch-weather.mjs`)** — Zero-dependency Node.js script that fetches NWS `/points` metadata, 7-day forecast, 72-hour hourly forecast, nearest station observation (converting °C to °F and wind to mph), and active alerts for `39.0545, -76.7152`, then writes normalized JSON to `web/weather.json`.
-- **Static Frontend (`web/index.html`)** — Self-contained HTML/CSS/JS page that loads `./weather.json` directly from GitHub Pages with active alert banners, current conditions, expandable 7-day forecast, and filterable 72-hour hourly chart and table.
-- **Scheduled & Manual Refresh (`.github/workflows/update-weather.yml`)** — Runs automatically once an hour (`cron: "0 * * * *"`) and can also be triggered manually via **Actions → Update Weather Data → Run workflow**. It fetches fresh NWS data, commits `web/weather.json` to the repository, and deploys `web/` to GitHub Pages.
+- **Data Fetcher (`scripts/fetch-weather.mjs`)** — Zero-dependency Node.js script that fetches NWS `/points` metadata, 7-day forecast, 72-hour hourly forecast, nearest station observation (converting °C to °F and wind to mph), active alerts, and RainViewer 20-mile radar frames (stitched and downsampled to compact 96×96 PNG data URIs) for `39.0545, -76.7152`, then writes normalized JSON to `web/weather.json`.
+- **Static Frontend (`web/index.html`)** — Self-contained HTML/CSS/JS page that loads `./weather.json` directly from GitHub Pages with the Sky Postcard layout, 5 switchable color themes (Light, Dark, Christmas, Aurora, Sunset), inline 20-mile animated precipitation radar over baked OpenStreetMap basemaps, interactive 72-hour temperature/precipitation trend chart, expandable vertical hourly table, Bento 7-day forecast, and clickable NWS alert banners.
+- **Scheduled & Manual Refresh (`.github/workflows/update-weather.yml`)** — Runs automatically once an hour (`cron: "0 * * * *"`) and can also be triggered manually via **Actions → Update Weather Data → Run workflow**. It fetches fresh NWS and RainViewer radar data, commits `web/weather.json` to the repository, and deploys `web/` to GitHub Pages.
 - **UI Auto-Deploy (`.github/workflows/deploy-pages.yml`)** — Automatically redeploys `web/` to GitHub Pages when `web/index.html` is updated on `main`.
 
 ## Updating Weather Data
@@ -29,7 +29,7 @@ Once complete, the workflow saves the updated `web/weather.json` in the repo and
 # Run unit tests
 npm test
 
-# Pull fresh NWS data into web/weather.json locally
+# Pull fresh NWS + RainViewer radar data into web/weather.json locally
 npm run fetch
 
 # Preview the static site locally
@@ -43,5 +43,6 @@ python3 -m http.server 8000 --directory web
 | `TARGET_LAT` | `39.0545` | Target latitude |
 | `TARGET_LON` | `-76.7152` | Target longitude |
 | `TARGET_ZIP` | `21113` | Display ZIP code |
-| `NWS_USER_AGENT` | `(weather-21113, https://github.com/sigfriedjk/weather-21113)` | `User-Agent` header sent to `api.weather.gov` (can also be set via GitHub Actions repo variable `NWS_USER_AGENT`) |
+| `RADAR_RADIUS_MI` | `20` | Precipitation radar coverage radius in miles |
+| `NWS_USER_AGENT` | `(weather-21113, https://github.com/sigfriedjk/weather-21113)` | `User-Agent` header sent to `api.weather.gov` and `api.rainviewer.com` (can also be set via GitHub Actions repo variable `NWS_USER_AGENT`) |
 | `OUTPUT_PATH` | `web/weather.json` | Output file path for fetched JSON |
