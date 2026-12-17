@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T19:56:33.287Z",
-  "nwsUpdatedAt": "2026-12-16T19:56:33.287Z",
+  "updatedAt": "2026-12-17T01:26:09.008Z",
+  "nwsUpdatedAt": "2026-12-17T01:26:09.008Z",
   "location": {
     "zip": "21113",
     "city": "Odenton",
@@ -14,45 +14,32 @@
   "current": {
     "stationId": "KBWI",
     "stationName": "Baltimore, Baltimore-Washington International Airport",
-    "observedAt": "2026-12-16T19:20:00+00:00",
-    "description": "Mostly Cloudy",
-    "tempF": 42.8,
-    "feelsLikeF": 34.5,
-    "dewpointF": 26.6,
-    "humidityPct": 52,
-    "windMph": 18,
-    "windGustMph": 24,
+    "observedAt": "2026-12-17T00:55:00+00:00",
+    "description": "Clear",
+    "tempF": 37.4,
+    "feelsLikeF": 28.5,
+    "dewpointF": 19.4,
+    "humidityPct": 48,
+    "windMph": 15,
+    "windGustMph": null,
     "windDir": "W",
     "windDeg": 280,
-    "pressureInHg": 29.98,
+    "pressureInHg": 30.19,
     "visibilityMi": 10
   },
   "forecast": [
     {
-      "name": "This Afternoon",
-      "startTime": "2026-12-16T14:00:00-05:00",
-      "endTime": "2026-12-16T18:00:00-05:00",
-      "isDaytime": true,
-      "tempF": 46,
-      "tempTrend": null,
-      "popPct": 2,
-      "windSpeed": "15 to 18 mph",
-      "windDirection": "W",
-      "shortForecast": "Mostly Sunny",
-      "detailedForecast": "Mostly sunny, with a high near 46. West wind 15 to 18 mph, with gusts as high as 40 mph."
-    },
-    {
       "name": "Tonight",
-      "startTime": "2026-12-16T18:00:00-05:00",
+      "startTime": "2026-12-16T20:00:00-05:00",
       "endTime": "2026-12-17T06:00:00-05:00",
       "isDaytime": false,
       "tempF": 25,
       "tempTrend": null,
       "popPct": 0,
-      "windSpeed": "2 to 13 mph",
+      "windSpeed": "2 to 10 mph",
       "windDirection": "W",
       "shortForecast": "Clear",
-      "detailedForecast": "Clear, with a low around 25. West wind 2 to 13 mph, with gusts as high as 29 mph."
+      "detailedForecast": "Clear, with a low around 25. West wind 2 to 10 mph, with gusts as high as 21 mph."
     },
     {
       "name": "Thursday",
@@ -104,7 +91,7 @@
       "windSpeed": "7 mph",
       "windDirection": "NW",
       "shortForecast": "Partly Cloudy",
-      "detailedForecast": "Partly cloudy, with a low around 25."
+      "detailedForecast": "Partly cloudy, with a low around 25. Northwest wind around 7 mph."
     },
     {
       "name": "Saturday",
@@ -208,70 +195,23 @@
       "windSpeed": "6 mph",
       "windDirection": "S",
       "shortForecast": "Partly Cloudy then Slight Chance Light Rain",
-      "detailedForecast": "A slight chance of rain after 1am. Partly cloudy, with a low around 44."
+      "detailedForecast": "A slight chance of rain after 1am. Partly cloudy, with a low around 44. Chance of precipitation is 20%."
+    },
+    {
+      "name": "Wednesday",
+      "startTime": "2026-12-23T06:00:00-05:00",
+      "endTime": "2026-12-23T18:00:00-05:00",
+      "isDaytime": true,
+      "tempF": 65,
+      "tempTrend": null,
+      "popPct": 56,
+      "windSpeed": "6 to 9 mph",
+      "windDirection": "S",
+      "shortForecast": "Light Rain Likely",
+      "detailedForecast": "Rain likely. Partly sunny, with a high near 65."
     }
   ],
   "hourly": [
-    {
-      "startTime": "2026-12-16T14:00:00-05:00",
-      "isDaytime": true,
-      "tempF": 45,
-      "popPct": 2,
-      "humidityPct": 51,
-      "windSpeed": "18 mph",
-      "windDirection": "W",
-      "shortForecast": "Mostly Sunny"
-    },
-    {
-      "startTime": "2026-12-16T15:00:00-05:00",
-      "isDaytime": true,
-      "tempF": 44,
-      "popPct": 1,
-      "humidityPct": 53,
-      "windSpeed": "18 mph",
-      "windDirection": "W",
-      "shortForecast": "Mostly Sunny"
-    },
-    {
-      "startTime": "2026-12-16T16:00:00-05:00",
-      "isDaytime": true,
-      "tempF": 42,
-      "popPct": 1,
-      "humidityPct": 55,
-      "windSpeed": "17 mph",
-      "windDirection": "W",
-      "shortForecast": "Sunny"
-    },
-    {
-      "startTime": "2026-12-16T17:00:00-05:00",
-      "isDaytime": true,
-      "tempF": 41,
-      "popPct": 0,
-      "humidityPct": 52,
-      "windSpeed": "15 mph",
-      "windDirection": "W",
-      "shortForecast": "Sunny"
-    },
-    {
-      "startTime": "2026-12-16T18:00:00-05:00",
-      "isDaytime": false,
-      "tempF": 38,
-      "popPct": 0,
-      "humidityPct": 59,
-      "windSpeed": "13 mph",
-      "windDirection": "W",
-      "shortForecast": "Clear"
-    },
-    {
-      "startTime": "2026-12-16T19:00:00-05:00",
-      "isDaytime": false,
-      "tempF": 39,
-      "popPct": 0,
-      "humidityPct": 50,
-      "windSpeed": "12 mph",
-      "windDirection": "W",
-      "shortForecast": "Clear"
-    },
     {
       "startTime": "2026-12-16T20:00:00-05:00",
       "isDaytime": false,
@@ -931,6 +871,66 @@
       "windSpeed": "7 mph",
       "windDirection": "NW",
       "shortForecast": "Mostly Sunny"
+    },
+    {
+      "startTime": "2026-12-19T14:00:00-05:00",
+      "isDaytime": true,
+      "tempF": 43,
+      "popPct": 0,
+      "humidityPct": 45,
+      "windSpeed": "6 mph",
+      "windDirection": "NW",
+      "shortForecast": "Mostly Sunny"
+    },
+    {
+      "startTime": "2026-12-19T15:00:00-05:00",
+      "isDaytime": true,
+      "tempF": 43,
+      "popPct": 0,
+      "humidityPct": 43,
+      "windSpeed": "6 mph",
+      "windDirection": "NW",
+      "shortForecast": "Mostly Sunny"
+    },
+    {
+      "startTime": "2026-12-19T16:00:00-05:00",
+      "isDaytime": true,
+      "tempF": 42,
+      "popPct": 0,
+      "humidityPct": 44,
+      "windSpeed": "5 mph",
+      "windDirection": "NW",
+      "shortForecast": "Mostly Sunny"
+    },
+    {
+      "startTime": "2026-12-19T17:00:00-05:00",
+      "isDaytime": true,
+      "tempF": 40,
+      "popPct": 0,
+      "humidityPct": 48,
+      "windSpeed": "3 mph",
+      "windDirection": "NW",
+      "shortForecast": "Mostly Sunny"
+    },
+    {
+      "startTime": "2026-12-19T18:00:00-05:00",
+      "isDaytime": false,
+      "tempF": 37,
+      "popPct": 0,
+      "humidityPct": 54,
+      "windSpeed": "3 mph",
+      "windDirection": "NW",
+      "shortForecast": "Partly Cloudy"
+    },
+    {
+      "startTime": "2026-12-19T19:00:00-05:00",
+      "isDaytime": false,
+      "tempF": 35,
+      "popPct": 0,
+      "humidityPct": 61,
+      "windSpeed": "2 mph",
+      "windDirection": "NW",
+      "shortForecast": "Partly Cloudy"
     }
   ],
   "radar": {
@@ -938,7 +938,7 @@
     "attributionText": "Weather data by RainViewer",
     "attributionUrl": "https://www.rainviewer.com",
     "available": true,
-    "generatedAt": "2026-12-16T19:55:23.000Z",
+    "generatedAt": "2026-12-17T01:25:24.000Z",
     "center": {
       "lat": 39.0545,
       "lon": -76.7152
@@ -956,40 +956,40 @@
     },
     "frames": [
       {
-        "time": "2026-12-16T19:00:00.000Z",
-        "coveragePct": 7,
-        "intensity": "heavy",
-        "imageDataUrl": "data:image/png;base64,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"
-      },
-      {
-        "time": "2026-12-16T19:10:00.000Z",
-        "coveragePct": 7,
-        "intensity": "heavy",
-        "imageDataUrl": "data:image/png;base64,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"
-      },
-      {
-        "time": "2026-12-16T19:20:00.000Z",
-        "coveragePct": 5,
-        "intensity": "heavy",
-        "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAEM0lEQVR42u2c62sTWRjG+6Uiikq7FesiSqGrLajd2qoIy6pgXWW9rKyr5DKZTCZzSWYytyRNG5M0aZK21m3demH1i5/KwvpJWPDvk6f2QJBlYWEmbNnnBy+TTPOlz3POe86ZOe8ZGPgXGNnEcVNLnBjYA9i51HglUC/Xytr3jYp+HddqSfuu5GambVMax/+hKrEDAyQadDU+7FryROAoU2VfnUWUvMwFv5A+KwzQ1PgoGpUIU0scVpXYINULCbRwXY0ftwxpDKIL4XFPVWIjWiZ+LKcnTzr51BnXkidxhRFULiIzvkw5aO0Q3DKlMYgPg/Rs4iuq1X9zBv/OIEIIIYSQ/+TMZYSzlj5MD3U1fsgypCHblIYLudTXfiE9UfHV2WpJuzLvqzNOXh7P6cn9VCtkIGrRUc7V5/WrzUXjRmvRvNmu5X5ca9oPNzpucrPrSltrXqpTy9+p+OoMDKJqIeJa8tGlBeMGBN/suinEizU/+2azmHv/bnFBBO6tLlkPForZKzQhXAO+WWlY93/fCPTtt5Ui4sN2rY74+GdjGfHXH/Um7m+teWn0hLKX+VZX4/uoXngG/IQWjpYuRO8NmIG/oVdsdJxkc9GcwzhB9ULAMqVT7Se520g9aOW9aac33r0sOzAAv0Mv8O30JNULwwBDGqpX9GvrrcLjV+uBJtJQb0B8BHoJDOg2rPtlLzPN6Wk4U9ADmG4uP8ndftZ2YmIAFqIL4RG/rXoKDNgZjAP1Ep73U8EQcPKpExAUJnyefjpJiA3RXz8LDGHA1qqvwoCnTfuX2rx+Fa8j+WYrvPXAEb+QnsTCC4PseqvwCGJDdGGA6AW/tp34ctW8hfe+eL1I9cI14mTJy0zvpKTlQgyCi1SE1AQT0EN2p6OzXBNElJLq8/o1pKPnK166dzyACTBldyCexSBOxUJGy8QPVgL1Yreev/e868q9BiBggOgBTEERUXSVKaShfzIgcJTzeIhHtSIgcJSzrar5AwZjrA+QesQYsNlxJQzCMIBrgcjGAXkcu9yQ68UDOrEQw3oBT02xx4cGREReTx7BbjfxpBQzHxGrS/bPWAdgIxaVinhtEDjKOez5xHjQqefv4orvSFHM//0zYQrvAbDpFld8x32q08d0ZO9sK5Sx73MsT/EJIYQQQgghhBBCCCGEEEIIIYQQQgghhPxvEKcnIlhF2UewTb3oKJM49KNVNedw8Ac+e3b6DI816AM4irK9W9iHqhoUeONzo2JcZyFfxBjZxCGUrOLQD9QPoLb45bqfhQEwxbPlCaoUIThzCNUyqKxERQ3KmhAo7GhVzZtlL3Nhr5yFvZfHgBHHkk+jchJ1BChvQuBgb5wjjfpjljNFPwPah8INy5RGUUvQU09wCkcXo/yVKhFCCCGEEEIIIYQQQgghhBBCCCGEEEIIIYQQQgghhOxRPgFqREpwV8KiagAAAABJRU5ErkJggg=="
-      },
-      {
-        "time": "2026-12-16T19:30:00.000Z",
-        "coveragePct": 2,
-        "intensity": "moderate",
-        "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAACxklEQVR42u3a70tTcRTHcZ/Yg6ICC0UQQ5j9ADUKtSQrpEiCKIigtrtdvbu/7+6u251za9pMUxSjiP7i+MQGPojCYBei9wu+MJx7cs79nu93O2doCD/FQSnXbfkrnz8l+a+HG+b347rz7ahm6fXJXvXt4YfoZbflrbRS+95GZe2W/j+JzBtpYs3pbztN99Fu23/6vuEs6X3PLlwkqmcQesXJzqbz4Gi38vrLQVLUOtmvvjvsVl4psO3UXkwTaybyS2MKrm3lz3t24VzoFS8nkTndrNvzCn4jseYir3jNtvLDRPWMCVCQD3aiF8cf4zdaeq0nO02s23pfQf/VZ5UQ7Yh6dX0mDs2cbeWvEtG/SMDmRvmOnva9TrC61wmedTbdZZWT0DVG//R5JSdwjQnPLowQzTNSuVAC0ur6rOq5Ar9VtxdqMbU8E6dLiA7VZq08r9eq5UQniwQ4xhUlQOVGgdeqhuZ04BqXiE4GfMcYr/ilqf7Sk+85hXFuMtmdAbpSjrvlwhg3GAAAAAAAgH9Hr004EQelqdArjhKRjKlHq9/02w1nSX3a37USMQBxUBpRQ0WtxX4zPQ7NKSKTETVR1ERX8DVKov6uphXULFd5IkLZ7ILcdtNdVgL6SdCu6E0sUI4GTY2VrXr57v52+FwJ0HiJhqrUaNcMj84JdsOAJZW16ztb3mMlQUslSTM+mnrQId0rSUw8DPA2pLNgVvV/u+k+1A7oLyWmldqLtcraTZIw2FJ0QbeiamTmdDC3G879bst/0hu8WlViNAERuAZ94Ax2xKSCfbosKQnt3jAtzfgMRH5Rh/O8ypCC3z8bVI40jsIYShY7wTVGtRMUdO0GLV1RewngipoFlRsFvD+KqDl/zQURmWyTMKxvzfpOoMOaiAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD4v/0AHQUvCj6a0yMAAAAASUVORK5CYII="
-      },
-      {
-        "time": "2026-12-16T19:40:00.000Z",
+        "time": "2026-12-17T00:30:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
-        "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAACs0lEQVR42u3Y3UtTcRzHcW+6KaybiKDIBIWEMIygBCmCMoLoAaKaTueezs529jynm87ppnMyH9IiKwQhECILKoiiCIquuupvig9xYByqi87o6v2CL+yc89vN5/t7OFtbG/6JERxqzyTGTs4WIpcalcSd7Yf55IfdcvXbu+rKj6/1zT/V59dz9d3tYuHxataoFM1BknQhGfN1l/Lh83YD3uyUZr68rTS+f6pt2KWG2KVnH1/N1jTuyVouuli2bpCiuwZ0ORvw/sWvVaCZrtJ1c2mMVoAasDQXv02KLqQsX7e2oOX5pEcNeL5VmFDAdr3cLhZ2nk7mnKWx6/W0nwa4lImP9VSno1fVAM3oZ5sTGTtkfd5aH4/rfnNt1DNBhb9cTXgWy9ZNUnTZAHsFPFjKhBSwZrdKn3XPWWu11KjCr89atxZKsWuk6EIiOnpkajw8oDAV7KPlbKQ5+PuL6THdt68181fmk0PaehR+edK4SIouRELD7dmk/9Rc0bzcqCTuKmDnbHc2QONqM7Hr+k4hF+onRZeihvfYdD48oFBXF5Le3207zQ3QGI3V1jWZDZ4lwRb8IMunA306jBvVxD3nKnBWcwPymeAZEmzhYay93bnt/G0FaPsivdYcxp36QabXSh2yCtluhEK3S9f2AazDO2X5TpBeC1jmyGHt55Upc1BN0FuRgtaBa5eu9UxjShPGhVzS32uGhw+SXmsO4gPZpL9Xs1pbi6oyZV7RuWCX7mmVqFEpy9cTM7wdJNci4cDQvnh0tEv/jo6nA32qfDpwupANnivmQv0qHbh6Hot4O9SwoN+zh+RaKOj37NUbkV1meHh/1PAeipsjnVbEezxqeI+qUSQFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMD/9xNoFs6+zbqavQAAAABJRU5ErkJggg=="
+        "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
       },
       {
-        "time": "2026-12-16T19:50:00.000Z",
+        "time": "2026-12-17T00:40:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
-        "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAACE0lEQVR42u3Z62vTUBzG8b7RFxM2EEUEHQzGVBSLY4iF4RwORRBFEWFdQtZLLm3Spl2a3tbLOlo2lOG/LA86EF8Jjp4X/X7gR8IJgfCc5JycJJNZEBXPWu0elZ5PB9X3s2H1g+r0uPJONe76e5f7Kh07G4efzk+iL6rvp7V91cW0bs1G4cduUs7FoXM7g39XKuwvxaHzYNTxdhWyOkLbST94O+r4r9U+bHuvekk5d5y625fbUcffHfd+dZDOUWcd1QvZwD1Y/t9r8kr56wvVCRXPWmnFxWeD1H2pwBWm9lW6q3WsWTt8EgX2up4YlfbVljaKWyqFr/aruJ4osNcW7kmo+vadeuhsJPVCNm0UN9NmaUul8OPQeRS4B/f0tPx5jlvM31DnRYF98yru/N83w3K/5eYWeUi6pjAVbMWz7oe+vaY7W+3zGA5bceHp+Un0mcnhr2Dm9UKg+eViGlukboDmlWHb2/kxix3SMEDzTC8pv/g2qX0lDUOSuJDVmoIkDGlEzsNJP3hDEobUq8661iEkQQcspmbt8DFDkOFJWN+XSMLMgu9Wu1Hc5C3IEK+Uv6t1wNk45FOEqQ7Qvwn9cyANM0PQkr7G6v8CaRh8DR20vR2SMKTqWSv6H0ESJjvBt1dJwfBcQAoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgPn6CZ1Av8NAeyt5AAAAAElFTkSuQmCC"
+        "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
+      },
+      {
+        "time": "2026-12-17T00:50:00.000Z",
+        "coveragePct": 0,
+        "intensity": "none",
+        "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
+      },
+      {
+        "time": "2026-12-17T01:00:00.000Z",
+        "coveragePct": 0,
+        "intensity": "none",
+        "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
+      },
+      {
+        "time": "2026-12-17T01:10:00.000Z",
+        "coveragePct": 0,
+        "intensity": "none",
+        "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
+      },
+      {
+        "time": "2026-12-17T01:20:00.000Z",
+        "coveragePct": 0,
+        "intensity": "none",
+        "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
       }
     ]
   }
