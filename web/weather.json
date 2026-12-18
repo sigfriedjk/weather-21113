@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T20:34:08.162Z",
-  "nwsUpdatedAt": "2026-12-18T20:34:08.162Z",
+  "updatedAt": "2026-12-18T23:55:59.103Z",
+  "nwsUpdatedAt": "2026-12-18T23:55:59.103Z",
   "location": {
     "zip": "21113",
     "city": "Odenton",
@@ -14,33 +14,20 @@
   "current": {
     "stationId": "KBWI",
     "stationName": "Baltimore, Baltimore-Washington International Airport",
-    "observedAt": "2026-12-18T20:05:00+00:00",
+    "observedAt": "2026-12-18T23:35:00+00:00",
     "description": "Cloudy",
-    "tempF": 46.4,
-    "feelsLikeF": 40.7,
+    "tempF": 44.6,
+    "feelsLikeF": 39.7,
     "dewpointF": 26.6,
-    "humidityPct": 46,
-    "windMph": 13,
+    "humidityPct": 49,
+    "windMph": 9,
     "windGustMph": null,
-    "windDir": "W",
-    "windDeg": 270,
-    "pressureInHg": 29.99,
+    "windDir": "NW",
+    "windDeg": 310,
+    "pressureInHg": 30.04,
     "visibilityMi": 10
   },
   "forecast": [
-    {
-      "name": "This Afternoon",
-      "startTime": "2026-12-18T15:00:00-05:00",
-      "endTime": "2026-12-18T18:00:00-05:00",
-      "isDaytime": true,
-      "tempF": 51,
-      "tempTrend": null,
-      "popPct": 2,
-      "windSpeed": "9 mph",
-      "windDirection": "W",
-      "shortForecast": "Mostly Cloudy",
-      "detailedForecast": "Mostly cloudy, with a high near 51. West wind around 9 mph."
-    },
     {
       "name": "Tonight",
       "startTime": "2026-12-18T18:00:00-05:00",
@@ -104,7 +91,7 @@
       "windSpeed": "6 mph",
       "windDirection": "SW",
       "shortForecast": "Partly Cloudy",
-      "detailedForecast": "Partly cloudy, with a low around 33."
+      "detailedForecast": "Partly cloudy, with a low around 33. Southwest wind around 6 mph."
     },
     {
       "name": "Monday",
@@ -208,40 +195,23 @@
       "windSpeed": "10 mph",
       "windDirection": "W",
       "shortForecast": "Light Rain Likely",
-      "detailedForecast": "Rain likely. Cloudy, with a low around 35."
+      "detailedForecast": "Rain likely. Cloudy, with a low around 35. Chance of precipitation is 60%."
+    },
+    {
+      "name": "Christmas Day",
+      "startTime": "2026-12-25T06:00:00-05:00",
+      "endTime": "2026-12-25T18:00:00-05:00",
+      "isDaytime": true,
+      "tempF": 48,
+      "tempTrend": null,
+      "popPct": 51,
+      "windSpeed": "13 mph",
+      "windDirection": "W",
+      "shortForecast": "Chance Light Rain then Partly Sunny",
+      "detailedForecast": "A chance of rain before 7am. Partly sunny, with a high near 48."
     }
   ],
   "hourly": [
-    {
-      "startTime": "2026-12-18T15:00:00-05:00",
-      "isDaytime": true,
-      "tempF": 49,
-      "popPct": 2,
-      "humidityPct": 50,
-      "windSpeed": "9 mph",
-      "windDirection": "W",
-      "shortForecast": "Mostly Cloudy"
-    },
-    {
-      "startTime": "2026-12-18T16:00:00-05:00",
-      "isDaytime": true,
-      "tempF": 48,
-      "popPct": 0,
-      "humidityPct": 49,
-      "windSpeed": "9 mph",
-      "windDirection": "W",
-      "shortForecast": "Mostly Cloudy"
-    },
-    {
-      "startTime": "2026-12-18T17:00:00-05:00",
-      "isDaytime": true,
-      "tempF": 47,
-      "popPct": 0,
-      "humidityPct": 51,
-      "windSpeed": "7 mph",
-      "windDirection": "W",
-      "shortForecast": "Mostly Cloudy"
-    },
     {
       "startTime": "2026-12-18T18:00:00-05:00",
       "isDaytime": false,
@@ -931,6 +901,36 @@
       "windSpeed": "8 mph",
       "windDirection": "W",
       "shortForecast": "Sunny"
+    },
+    {
+      "startTime": "2026-12-21T15:00:00-05:00",
+      "isDaytime": true,
+      "tempF": 53,
+      "popPct": 0,
+      "humidityPct": 48,
+      "windSpeed": "7 mph",
+      "windDirection": "W",
+      "shortForecast": "Sunny"
+    },
+    {
+      "startTime": "2026-12-21T16:00:00-05:00",
+      "isDaytime": true,
+      "tempF": 52,
+      "popPct": 0,
+      "humidityPct": 50,
+      "windSpeed": "5 mph",
+      "windDirection": "W",
+      "shortForecast": "Sunny"
+    },
+    {
+      "startTime": "2026-12-21T17:00:00-05:00",
+      "isDaytime": true,
+      "tempF": 50,
+      "popPct": 0,
+      "humidityPct": 52,
+      "windSpeed": "3 mph",
+      "windDirection": "W",
+      "shortForecast": "Sunny"
     }
   ],
   "radar": {
@@ -938,7 +938,7 @@
     "attributionText": "Weather data by RainViewer",
     "attributionUrl": "https://www.rainviewer.com",
     "available": true,
-    "generatedAt": "2026-12-18T20:30:22.000Z",
+    "generatedAt": "2026-12-18T23:55:23.000Z",
     "center": {
       "lat": 39.0545,
       "lon": -76.7152
@@ -956,37 +956,37 @@
     },
     "frames": [
       {
-        "time": "2026-12-18T19:40:00.000Z",
+        "time": "2026-12-18T23:00:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
         "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
       },
       {
-        "time": "2026-12-18T19:50:00.000Z",
+        "time": "2026-12-18T23:10:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
         "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
       },
       {
-        "time": "2026-12-18T20:00:00.000Z",
+        "time": "2026-12-18T23:20:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
         "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
       },
       {
-        "time": "2026-12-18T20:10:00.000Z",
+        "time": "2026-12-18T23:30:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
         "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
       },
       {
-        "time": "2026-12-18T20:20:00.000Z",
+        "time": "2026-12-18T23:40:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
         "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
       },
       {
-        "time": "2026-12-18T20:30:00.000Z",
+        "time": "2026-12-18T23:50:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
         "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
