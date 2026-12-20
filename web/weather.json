@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T01:57:33.105Z",
-  "nwsUpdatedAt": "2026-12-20T01:57:33.105Z",
+  "updatedAt": "2026-12-20T08:16:15.775Z",
+  "nwsUpdatedAt": "2026-12-20T08:16:15.775Z",
   "location": {
     "zip": "21113",
     "city": "Odenton",
@@ -14,45 +14,45 @@
   "current": {
     "stationId": "KBWI",
     "stationName": "Baltimore, Baltimore-Washington International Airport",
-    "observedAt": "2026-12-20T00:54:00+00:00",
-    "description": "Unavailable",
-    "tempF": 37,
-    "feelsLikeF": 31.6,
-    "dewpointF": 21,
-    "humidityPct": 52,
-    "windMph": 7,
+    "observedAt": "2026-12-20T07:45:00+00:00",
+    "description": "Clear",
+    "tempF": 28.4,
+    "feelsLikeF": 28.4,
+    "dewpointF": 21.2,
+    "humidityPct": 74,
+    "windMph": 0,
     "windGustMph": null,
-    "windDir": "WNW",
-    "windDeg": 300,
-    "pressureInHg": 30.07,
+    "windDir": "N",
+    "windDeg": 0,
+    "pressureInHg": 30.04,
     "visibilityMi": 10
   },
   "forecast": [
     {
-      "name": "Tonight",
-      "startTime": "2026-12-19T20:00:00-05:00",
+      "name": "Overnight",
+      "startTime": "2026-12-20T03:00:00-05:00",
       "endTime": "2026-12-20T06:00:00-05:00",
       "isDaytime": false,
       "tempF": 23,
       "tempTrend": null,
       "popPct": 0,
       "windSpeed": "3 mph",
-      "windDirection": "NW",
+      "windDirection": "W",
       "shortForecast": "Partly Cloudy",
-      "detailedForecast": "Partly cloudy, with a low around 23. Northwest wind around 3 mph."
+      "detailedForecast": "Partly cloudy, with a low around 23. West wind around 3 mph."
     },
     {
       "name": "Sunday",
       "startTime": "2026-12-20T06:00:00-05:00",
       "endTime": "2026-12-20T18:00:00-05:00",
       "isDaytime": true,
-      "tempF": 47,
+      "tempF": 48,
       "tempTrend": null,
-      "popPct": 2,
-      "windSpeed": "3 to 9 mph",
+      "popPct": 1,
+      "windSpeed": "3 to 8 mph",
       "windDirection": "SW",
-      "shortForecast": "Sunny",
-      "detailedForecast": "Sunny, with a high near 47. Southwest wind 3 to 9 mph."
+      "shortForecast": "Mostly Sunny",
+      "detailedForecast": "Mostly sunny, with a high near 48. Southwest wind 3 to 8 mph."
     },
     {
       "name": "Sunday Night",
@@ -61,7 +61,7 @@
       "isDaytime": false,
       "tempF": 36,
       "tempTrend": null,
-      "popPct": 2,
+      "popPct": 4,
       "windSpeed": "6 mph",
       "windDirection": "SW",
       "shortForecast": "Partly Cloudy",
@@ -74,24 +74,24 @@
       "isDaytime": true,
       "tempF": 53,
       "tempTrend": null,
-      "popPct": 0,
+      "popPct": 4,
       "windSpeed": "6 to 12 mph",
       "windDirection": "W",
-      "shortForecast": "Sunny",
-      "detailedForecast": "Sunny, with a high near 53. West wind 6 to 12 mph, with gusts as high as 20 mph."
+      "shortForecast": "Mostly Sunny",
+      "detailedForecast": "Mostly sunny, with a high near 53. West wind 6 to 12 mph, with gusts as high as 21 mph."
     },
     {
       "name": "Monday Night",
       "startTime": "2026-12-21T18:00:00-05:00",
       "endTime": "2026-12-22T06:00:00-05:00",
       "isDaytime": false,
-      "tempF": 30,
+      "tempF": 31,
       "tempTrend": null,
       "popPct": 0,
-      "windSpeed": "1 to 6 mph",
-      "windDirection": "N",
+      "windSpeed": "1 to 5 mph",
+      "windDirection": "NW",
       "shortForecast": "Mostly Clear",
-      "detailedForecast": "Mostly clear, with a low around 30. North wind 1 to 6 mph."
+      "detailedForecast": "Mostly clear, with a low around 31. Northwest wind 1 to 5 mph."
     },
     {
       "name": "Tuesday",
@@ -102,7 +102,7 @@
       "tempTrend": null,
       "popPct": 0,
       "windSpeed": "2 to 8 mph",
-      "windDirection": "SE",
+      "windDirection": "E",
       "shortForecast": "Mostly Sunny",
       "detailedForecast": "Mostly sunny, with a high near 53."
     },
@@ -111,13 +111,13 @@
       "startTime": "2026-12-22T18:00:00-05:00",
       "endTime": "2026-12-23T06:00:00-05:00",
       "isDaytime": false,
-      "tempF": 42,
+      "tempF": 41,
       "tempTrend": null,
-      "popPct": 15,
+      "popPct": 8,
       "windSpeed": "2 to 6 mph",
       "windDirection": "SE",
-      "shortForecast": "Mostly Cloudy then Slight Chance Light Rain",
-      "detailedForecast": "A slight chance of rain after 1am. Mostly cloudy, with a low around 42. Chance of precipitation is 20%."
+      "shortForecast": "Mostly Cloudy",
+      "detailedForecast": "Mostly cloudy, with a low around 41."
     },
     {
       "name": "Wednesday",
@@ -126,50 +126,50 @@
       "isDaytime": true,
       "tempF": 64,
       "tempTrend": null,
-      "popPct": 65,
-      "windSpeed": "3 to 14 mph",
+      "popPct": 83,
+      "windSpeed": "3 to 16 mph",
       "windDirection": "SE",
-      "shortForecast": "Light Rain Likely",
-      "detailedForecast": "Rain likely. Mostly cloudy, with a high near 64. Chance of precipitation is 70%."
+      "shortForecast": "Light Rain",
+      "detailedForecast": "Rain after 7am. Cloudy, with a high near 64. Chance of precipitation is 80%."
     },
     {
       "name": "Wednesday Night",
       "startTime": "2026-12-23T18:00:00-05:00",
       "endTime": "2026-12-24T06:00:00-05:00",
       "isDaytime": false,
-      "tempF": 58,
+      "tempF": 57,
       "tempTrend": null,
-      "popPct": 93,
-      "windSpeed": "14 to 18 mph",
+      "popPct": 100,
+      "windSpeed": "16 mph",
       "windDirection": "SE",
       "shortForecast": "Light Rain",
-      "detailedForecast": "Rain likely before 7pm, then rain and a slight chance of thunderstorms. Cloudy, with a low around 58. Chance of precipitation is 90%."
+      "detailedForecast": "Rain before 7pm, then rain and a chance of thunderstorms. Cloudy, with a low around 57. Chance of precipitation is 100%."
     },
     {
       "name": "Thursday",
       "startTime": "2026-12-24T06:00:00-05:00",
       "endTime": "2026-12-24T18:00:00-05:00",
       "isDaytime": true,
-      "tempF": 69,
+      "tempF": 66,
       "tempTrend": null,
-      "popPct": 92,
-      "windSpeed": "9 to 18 mph",
-      "windDirection": "S",
+      "popPct": 96,
+      "windSpeed": "12 to 15 mph",
+      "windDirection": "SW",
       "shortForecast": "Light Rain",
-      "detailedForecast": "Rain and a slight chance of thunderstorms. Cloudy, with a high near 69. Chance of precipitation is 90%."
+      "detailedForecast": "Rain and a slight chance of thunderstorms. Cloudy, with a high near 66. Chance of precipitation is 100%."
     },
     {
       "name": "Thursday Night",
       "startTime": "2026-12-24T18:00:00-05:00",
       "endTime": "2026-12-25T06:00:00-05:00",
       "isDaytime": false,
-      "tempF": 37,
+      "tempF": 30,
       "tempTrend": null,
-      "popPct": 75,
-      "windSpeed": "8 to 13 mph",
-      "windDirection": "W",
-      "shortForecast": "Light Rain",
-      "detailedForecast": "Rain. Cloudy, with a low around 37. Chance of precipitation is 80%."
+      "popPct": 25,
+      "windSpeed": "13 mph",
+      "windDirection": "NW",
+      "shortForecast": "Chance Light Rain",
+      "detailedForecast": "A chance of rain before 1am. Cloudy, with a low around 30. Chance of precipitation is 30%."
     },
     {
       "name": "Christmas Day",
@@ -178,110 +178,40 @@
       "isDaytime": true,
       "tempF": 46,
       "tempTrend": null,
-      "popPct": 72,
-      "windSpeed": "10 to 14 mph",
+      "popPct": 11,
+      "windSpeed": "10 to 16 mph",
       "windDirection": "W",
-      "shortForecast": "Chance Rain And Snow",
-      "detailedForecast": "Rain likely before 7am, then a chance of rain and snow between 7am and 1pm. Mostly cloudy, with a high near 46. Chance of precipitation is 70%."
+      "shortForecast": "Mostly Sunny",
+      "detailedForecast": "Mostly sunny, with a high near 46."
     },
     {
       "name": "Friday Night",
       "startTime": "2026-12-25T18:00:00-05:00",
       "endTime": "2026-12-26T06:00:00-05:00",
       "isDaytime": false,
-      "tempF": 26,
+      "tempF": 29,
       "tempTrend": null,
-      "popPct": 7,
+      "popPct": 1,
       "windSpeed": "8 mph",
-      "windDirection": "W",
-      "shortForecast": "Partly Cloudy",
-      "detailedForecast": "Partly cloudy, with a low around 26."
+      "windDirection": "SW",
+      "shortForecast": "Mostly Clear",
+      "detailedForecast": "Mostly clear, with a low around 29."
     },
     {
       "name": "Saturday",
       "startTime": "2026-12-26T06:00:00-05:00",
       "endTime": "2026-12-26T18:00:00-05:00",
       "isDaytime": true,
-      "tempF": 50,
+      "tempF": 52,
       "tempTrend": null,
-      "popPct": 4,
-      "windSpeed": "6 to 9 mph",
-      "windDirection": "W",
+      "popPct": 1,
+      "windSpeed": "8 mph",
+      "windDirection": "SW",
       "shortForecast": "Sunny",
-      "detailedForecast": "Sunny, with a high near 50."
+      "detailedForecast": "Sunny, with a high near 52."
     }
   ],
   "hourly": [
-    {
-      "startTime": "2026-12-19T20:00:00-05:00",
-      "isDaytime": false,
-      "tempF": 35,
-      "popPct": 0,
-      "humidityPct": 66,
-      "windSpeed": "2 mph",
-      "windDirection": "NW",
-      "shortForecast": "Mostly Cloudy"
-    },
-    {
-      "startTime": "2026-12-19T21:00:00-05:00",
-      "isDaytime": false,
-      "tempF": 33,
-      "popPct": 0,
-      "humidityPct": 72,
-      "windSpeed": "2 mph",
-      "windDirection": "NW",
-      "shortForecast": "Mostly Cloudy"
-    },
-    {
-      "startTime": "2026-12-19T22:00:00-05:00",
-      "isDaytime": false,
-      "tempF": 32,
-      "popPct": 0,
-      "humidityPct": 75,
-      "windSpeed": "2 mph",
-      "windDirection": "NW",
-      "shortForecast": "Mostly Cloudy"
-    },
-    {
-      "startTime": "2026-12-19T23:00:00-05:00",
-      "isDaytime": false,
-      "tempF": 32,
-      "popPct": 0,
-      "humidityPct": 72,
-      "windSpeed": "2 mph",
-      "windDirection": "NW",
-      "shortForecast": "Partly Cloudy"
-    },
-    {
-      "startTime": "2026-12-20T00:00:00-05:00",
-      "isDaytime": false,
-      "tempF": 30,
-      "popPct": 0,
-      "humidityPct": 75,
-      "windSpeed": "2 mph",
-      "windDirection": "NW",
-      "shortForecast": "Partly Cloudy"
-    },
-    {
-      "startTime": "2026-12-20T01:00:00-05:00",
-      "isDaytime": false,
-      "tempF": 28,
-      "popPct": 0,
-      "humidityPct": 78,
-      "windSpeed": "2 mph",
-      "windDirection": "NW",
-      "shortForecast": "Mostly Clear"
-    },
-    {
-      "startTime": "2026-12-20T02:00:00-05:00",
-      "isDaytime": false,
-      "tempF": 25,
-      "popPct": 0,
-      "humidityPct": 88,
-      "windSpeed": "2 mph",
-      "windDirection": "NW",
-      "shortForecast": "Mostly Clear"
-    },
     {
       "startTime": "2026-12-20T03:00:00-05:00",
       "isDaytime": false,
@@ -290,7 +220,7 @@
       "humidityPct": 88,
       "windSpeed": "2 mph",
       "windDirection": "NW",
-      "shortForecast": "Mostly Clear"
+      "shortForecast": "Partly Cloudy"
     },
     {
       "startTime": "2026-12-20T04:00:00-05:00",
@@ -300,14 +230,14 @@
       "humidityPct": 92,
       "windSpeed": "3 mph",
       "windDirection": "W",
-      "shortForecast": "Mostly Clear"
+      "shortForecast": "Partly Cloudy"
     },
     {
       "startTime": "2026-12-20T05:00:00-05:00",
       "isDaytime": false,
       "tempF": 23,
       "popPct": 0,
-      "humidityPct": 92,
+      "humidityPct": 96,
       "windSpeed": "3 mph",
       "windDirection": "W",
       "shortForecast": "Mostly Clear"
@@ -315,9 +245,9 @@
     {
       "startTime": "2026-12-20T06:00:00-05:00",
       "isDaytime": true,
-      "tempF": 24,
+      "tempF": 23,
       "popPct": 0,
-      "humidityPct": 88,
+      "humidityPct": 96,
       "windSpeed": "3 mph",
       "windDirection": "W",
       "shortForecast": "Sunny"
@@ -326,8 +256,8 @@
       "startTime": "2026-12-20T07:00:00-05:00",
       "isDaytime": true,
       "tempF": 23,
-      "popPct": 0,
-      "humidityPct": 92,
+      "popPct": 1,
+      "humidityPct": 96,
       "windSpeed": "3 mph",
       "windDirection": "SW",
       "shortForecast": "Sunny"
@@ -340,85 +270,85 @@
       "humidityPct": 92,
       "windSpeed": "5 mph",
       "windDirection": "SW",
-      "shortForecast": "Sunny"
+      "shortForecast": "Mostly Sunny"
     },
     {
       "startTime": "2026-12-20T09:00:00-05:00",
       "isDaytime": true,
       "tempF": 31,
       "popPct": 1,
-      "humidityPct": 78,
-      "windSpeed": "6 mph",
+      "humidityPct": 72,
+      "windSpeed": "5 mph",
       "windDirection": "SW",
-      "shortForecast": "Sunny"
+      "shortForecast": "Mostly Sunny"
     },
     {
       "startTime": "2026-12-20T10:00:00-05:00",
       "isDaytime": true,
       "tempF": 36,
       "popPct": 1,
-      "humidityPct": 67,
-      "windSpeed": "7 mph",
+      "humidityPct": 61,
+      "windSpeed": "6 mph",
       "windDirection": "SW",
-      "shortForecast": "Sunny"
+      "shortForecast": "Mostly Sunny"
     },
     {
       "startTime": "2026-12-20T11:00:00-05:00",
       "isDaytime": true,
       "tempF": 40,
       "popPct": 1,
-      "humidityPct": 59,
+      "humidityPct": 55,
       "windSpeed": "7 mph",
       "windDirection": "SW",
-      "shortForecast": "Sunny"
+      "shortForecast": "Mostly Sunny"
     },
     {
       "startTime": "2026-12-20T12:00:00-05:00",
       "isDaytime": true,
-      "tempF": 43,
+      "tempF": 44,
       "popPct": 1,
-      "humidityPct": 55,
+      "humidityPct": 49,
       "windSpeed": "8 mph",
       "windDirection": "SW",
-      "shortForecast": "Sunny"
+      "shortForecast": "Mostly Sunny"
     },
     {
       "startTime": "2026-12-20T13:00:00-05:00",
       "isDaytime": true,
-      "tempF": 45,
-      "popPct": 2,
-      "humidityPct": 51,
-      "windSpeed": "9 mph",
-      "windDirection": "W",
+      "tempF": 46,
+      "popPct": 1,
+      "humidityPct": 47,
+      "windSpeed": "8 mph",
+      "windDirection": "SW",
       "shortForecast": "Mostly Sunny"
     },
     {
       "startTime": "2026-12-20T14:00:00-05:00",
       "isDaytime": true,
-      "tempF": 46,
-      "popPct": 2,
-      "humidityPct": 49,
-      "windSpeed": "8 mph",
-      "windDirection": "SW",
-      "shortForecast": "Sunny"
-    },
-    {
-      "startTime": "2026-12-20T15:00:00-05:00",
-      "isDaytime": true,
-      "tempF": 46,
-      "popPct": 2,
-      "humidityPct": 51,
+      "tempF": 47,
+      "popPct": 1,
+      "humidityPct": 45,
       "windSpeed": "8 mph",
       "windDirection": "SW",
       "shortForecast": "Mostly Sunny"
     },
     {
+      "startTime": "2026-12-20T15:00:00-05:00",
+      "isDaytime": true,
+      "tempF": 48,
+      "popPct": 1,
+      "humidityPct": 44,
+      "windSpeed": "7 mph",
+      "windDirection": "SW",
+      "shortForecast": "Partly Sunny"
+    },
+    {
       "startTime": "2026-12-20T16:00:00-05:00",
       "isDaytime": true,
-      "tempF": 47,
-      "popPct": 2,
+      "tempF": 46,
+      "popPct": 1,
       "humidityPct": 49,
-      "windSpeed": "7 mph",
+      "windSpeed": "6 mph",
       "windDirection": "SW",
       "shortForecast": "Mostly Sunny"
     },
@@ -426,10 +356,10 @@
       "startTime": "2026-12-20T17:00:00-05:00",
       "isDaytime": true,
       "tempF": 44,
-      "popPct": 2,
-      "humidityPct": 55,
-      "windSpeed": "7 mph",
-      "windDirection": "SW",
+      "popPct": 1,
+      "humidityPct": 53,
+      "windSpeed": "6 mph",
+      "windDirection": "S",
       "shortForecast": "Sunny"
     },
     {
@@ -438,36 +368,36 @@
       "tempF": 42,
       "popPct": 2,
       "humidityPct": 60,
-      "windSpeed": "6 mph",
+      "windSpeed": "5 mph",
       "windDirection": "S",
-      "shortForecast": "Mostly Clear"
+      "shortForecast": "Partly Cloudy"
     },
     {
       "startTime": "2026-12-20T19:00:00-05:00",
       "isDaytime": false,
       "tempF": 41,
-      "popPct": 0,
-      "humidityPct": 65,
-      "windSpeed": "6 mph",
+      "popPct": 4,
+      "humidityPct": 62,
+      "windSpeed": "5 mph",
       "windDirection": "S",
-      "shortForecast": "Partly Cloudy"
+      "shortForecast": "Mostly Clear"
     },
     {
       "startTime": "2026-12-20T20:00:00-05:00",
       "isDaytime": false,
       "tempF": 40,
-      "popPct": 0,
-      "humidityPct": 70,
+      "popPct": 4,
+      "humidityPct": 64,
       "windSpeed": "6 mph",
-      "windDirection": "SW",
+      "windDirection": "S",
       "shortForecast": "Mostly Clear"
     },
     {
       "startTime": "2026-12-20T21:00:00-05:00",
       "isDaytime": false,
       "tempF": 39,
-      "popPct": 0,
-      "humidityPct": 73,
+      "popPct": 4,
+      "humidityPct": 70,
       "windSpeed": "6 mph",
       "windDirection": "SW",
       "shortForecast": "Mostly Clear"
@@ -475,9 +405,9 @@
     {
       "startTime": "2026-12-20T22:00:00-05:00",
       "isDaytime": false,
-      "tempF": 39,
-      "popPct": 0,
-      "humidityPct": 76,
+      "tempF": 38,
+      "popPct": 4,
+      "humidityPct": 73,
       "windSpeed": "6 mph",
       "windDirection": "SW",
       "shortForecast": "Mostly Clear"
@@ -486,8 +416,8 @@
       "startTime": "2026-12-20T23:00:00-05:00",
       "isDaytime": false,
       "tempF": 38,
-      "popPct": 0,
-      "humidityPct": 79,
+      "popPct": 4,
+      "humidityPct": 73,
       "windSpeed": "6 mph",
       "windDirection": "SW",
       "shortForecast": "Mostly Clear"
@@ -495,9 +425,9 @@
     {
       "startTime": "2026-12-21T00:00:00-05:00",
       "isDaytime": false,
-      "tempF": 38,
-      "popPct": 0,
-      "humidityPct": 79,
+      "tempF": 37,
+      "popPct": 4,
+      "humidityPct": 72,
       "windSpeed": "6 mph",
       "windDirection": "SW",
       "shortForecast": "Mostly Clear"
@@ -506,18 +436,18 @@
       "startTime": "2026-12-21T01:00:00-05:00",
       "isDaytime": false,
       "tempF": 37,
-      "popPct": 0,
-      "humidityPct": 79,
+      "popPct": 3,
+      "humidityPct": 72,
       "windSpeed": "6 mph",
       "windDirection": "SW",
-      "shortForecast": "Partly Cloudy"
+      "shortForecast": "Mostly Clear"
     },
     {
       "startTime": "2026-12-21T02:00:00-05:00",
       "isDaytime": false,
       "tempF": 37,
-      "popPct": 0,
-      "humidityPct": 79,
+      "popPct": 3,
+      "humidityPct": 70,
       "windSpeed": "6 mph",
       "windDirection": "SW",
       "shortForecast": "Partly Cloudy"
@@ -525,29 +455,29 @@
     {
       "startTime": "2026-12-21T03:00:00-05:00",
       "isDaytime": false,
-      "tempF": 37,
-      "popPct": 0,
-      "humidityPct": 79,
+      "tempF": 36,
+      "popPct": 3,
+      "humidityPct": 72,
       "windSpeed": "6 mph",
-      "windDirection": "W",
-      "shortForecast": "Partly Cloudy"
+      "windDirection": "SW",
+      "shortForecast": "Mostly Cloudy"
     },
     {
       "startTime": "2026-12-21T04:00:00-05:00",
       "isDaytime": false,
-      "tempF": 37,
-      "popPct": 0,
-      "humidityPct": 79,
+      "tempF": 36,
+      "popPct": 3,
+      "humidityPct": 72,
       "windSpeed": "6 mph",
-      "windDirection": "W",
-      "shortForecast": "Partly Cloudy"
+      "windDirection": "SW",
+      "shortForecast": "Mostly Cloudy"
     },
     {
       "startTime": "2026-12-21T05:00:00-05:00",
       "isDaytime": false,
       "tempF": 36,
       "popPct": 0,
-      "humidityPct": 82,
+      "humidityPct": 72,
       "windSpeed": "6 mph",
       "windDirection": "W",
       "shortForecast": "Partly Cloudy"
@@ -555,69 +485,69 @@
     {
       "startTime": "2026-12-21T06:00:00-05:00",
       "isDaytime": true,
-      "tempF": 37,
-      "popPct": 0,
-      "humidityPct": 79,
+      "tempF": 36,
+      "popPct": 4,
+      "humidityPct": 72,
       "windSpeed": "6 mph",
       "windDirection": "W",
-      "shortForecast": "Mostly Sunny"
+      "shortForecast": "Mostly Cloudy"
     },
     {
       "startTime": "2026-12-21T07:00:00-05:00",
       "isDaytime": true,
       "tempF": 36,
       "popPct": 0,
-      "humidityPct": 82,
+      "humidityPct": 75,
       "windSpeed": "6 mph",
       "windDirection": "W",
-      "shortForecast": "Mostly Sunny"
+      "shortForecast": "Partly Sunny"
     },
     {
       "startTime": "2026-12-21T08:00:00-05:00",
       "isDaytime": true,
-      "tempF": 37,
+      "tempF": 36,
       "popPct": 0,
-      "humidityPct": 82,
-      "windSpeed": "6 mph",
+      "humidityPct": 79,
+      "windSpeed": "7 mph",
       "windDirection": "W",
       "shortForecast": "Mostly Sunny"
     },
     {
       "startTime": "2026-12-21T09:00:00-05:00",
       "isDaytime": true,
-      "tempF": 41,
+      "tempF": 42,
       "popPct": 0,
-      "humidityPct": 76,
-      "windSpeed": "6 mph",
+      "humidityPct": 70,
+      "windSpeed": "7 mph",
       "windDirection": "W",
-      "shortForecast": "Mostly Sunny"
+      "shortForecast": "Sunny"
     },
     {
       "startTime": "2026-12-21T10:00:00-05:00",
       "isDaytime": true,
       "tempF": 47,
       "popPct": 0,
-      "humidityPct": 65,
-      "windSpeed": "7 mph",
+      "humidityPct": 60,
+      "windSpeed": "8 mph",
       "windDirection": "W",
-      "shortForecast": "Sunny"
+      "shortForecast": "Mostly Sunny"
     },
     {
       "startTime": "2026-12-21T11:00:00-05:00",
       "isDaytime": true,
       "tempF": 50,
       "popPct": 0,
-      "humidityPct": 58,
-      "windSpeed": "9 mph",
+      "humidityPct": 54,
+      "windSpeed": "10 mph",
       "windDirection": "W",
       "shortForecast": "Sunny"
     },
     {
       "startTime": "2026-12-21T12:00:00-05:00",
       "isDaytime": true,
-      "tempF": 52,
+      "tempF": 51,
       "popPct": 0,
-      "humidityPct": 52,
+      "humidityPct": 50,
       "windSpeed": "10 mph",
       "windDirection": "W",
       "shortForecast": "Sunny"
@@ -627,75 +557,85 @@
       "isDaytime": true,
       "tempF": 52,
       "popPct": 0,
-      "humidityPct": 48,
+      "humidityPct": 46,
       "windSpeed": "12 mph",
       "windDirection": "W",
-      "shortForecast": "Sunny"
+      "shortForecast": "Mostly Sunny"
     },
     {
       "startTime": "2026-12-21T14:00:00-05:00",
       "isDaytime": true,
       "tempF": 53,
       "popPct": 0,
-      "humidityPct": 44,
-      "windSpeed": "12 mph",
+      "humidityPct": 43,
+      "windSpeed": "10 mph",
       "windDirection": "W",
       "shortForecast": "Sunny"
     },
     {
       "startTime": "2026-12-21T15:00:00-05:00",
       "isDaytime": true,
-      "tempF": 53,
+      "tempF": 52,
       "popPct": 0,
       "humidityPct": 43,
       "windSpeed": "9 mph",
       "windDirection": "W",
-      "shortForecast": "Sunny"
+      "shortForecast": "Mostly Sunny"
     },
     {
       "startTime": "2026-12-21T16:00:00-05:00",
       "isDaytime": true,
       "tempF": 51,
       "popPct": 0,
-      "humidityPct": 44,
-      "windSpeed": "8 mph",
+      "humidityPct": 42,
+      "windSpeed": "7 mph",
       "windDirection": "W",
       "shortForecast": "Sunny"
     },
     {
       "startTime": "2026-12-21T17:00:00-05:00",
       "isDaytime": true,
-      "tempF": 49,
+      "tempF": 48,
       "popPct": 0,
-      "humidityPct": 48,
-      "windSpeed": "7 mph",
+      "humidityPct": 47,
+      "windSpeed": "6 mph",
       "windDirection": "W",
       "shortForecast": "Sunny"
     },
     {
       "startTime": "2026-12-21T18:00:00-05:00",
       "isDaytime": false,
-      "tempF": 46,
+      "tempF": 45,
       "popPct": 0,
       "humidityPct": 53,
-      "windSpeed": "6 mph",
-      "windDirection": "NW",
-      "shortForecast": "Mostly Clear"
+      "windSpeed": "5 mph",
+      "windDirection": "W",
+      "shortForecast": "Clear"
     },
     {
       "startTime": "2026-12-21T19:00:00-05:00",
       "isDaytime": false,
       "tempF": 43,
       "popPct": 0,
-      "humidityPct": 60,
-      "windSpeed": "5 mph",
-      "windDirection": "NW",
-      "shortForecast": "Mostly Clear"
+      "humidityPct": 55,
+      "windSpeed": "3 mph",
+      "windDirection": "W",
+      "shortForecast": "Clear"
     },
     {
       "startTime": "2026-12-21T20:00:00-05:00",
       "isDaytime": false,
       "tempF": 41,
+      "popPct": 0,
+      "humidityPct": 59,
+      "windSpeed": "3 mph",
+      "windDirection": "W",
+      "shortForecast": "Clear"
+    },
+    {
+      "startTime": "2026-12-21T21:00:00-05:00",
+      "isDaytime": false,
+      "tempF": 40,
       "popPct": 0,
       "humidityPct": 62,
       "windSpeed": "3 mph",
@@ -703,31 +643,21 @@
       "shortForecast": "Mostly Clear"
     },
     {
-      "startTime": "2026-12-21T21:00:00-05:00",
+      "startTime": "2026-12-21T22:00:00-05:00",
       "isDaytime": false,
       "tempF": 39,
       "popPct": 0,
-      "humidityPct": 67,
-      "windSpeed": "3 mph",
-      "windDirection": "NW",
-      "shortForecast": "Clear"
-    },
-    {
-      "startTime": "2026-12-21T22:00:00-05:00",
-      "isDaytime": false,
-      "tempF": 38,
-      "popPct": 0,
-      "humidityPct": 67,
+      "humidityPct": 62,
       "windSpeed": "2 mph",
       "windDirection": "NW",
-      "shortForecast": "Clear"
+      "shortForecast": "Mostly Clear"
     },
     {
       "startTime": "2026-12-21T23:00:00-05:00",
       "isDaytime": false,
-      "tempF": 36,
+      "tempF": 37,
       "popPct": 0,
-      "humidityPct": 72,
+      "humidityPct": 67,
       "windSpeed": "2 mph",
       "windDirection": "NW",
       "shortForecast": "Mostly Clear"
@@ -735,9 +665,9 @@
     {
       "startTime": "2026-12-22T00:00:00-05:00",
       "isDaytime": false,
-      "tempF": 35,
+      "tempF": 36,
       "popPct": 0,
-      "humidityPct": 75,
+      "humidityPct": 67,
       "windSpeed": "1 mph",
       "windDirection": "NW",
       "shortForecast": "Mostly Clear"
@@ -747,7 +677,7 @@
       "isDaytime": false,
       "tempF": 34,
       "popPct": 0,
-      "humidityPct": 78,
+      "humidityPct": 72,
       "windSpeed": "1 mph",
       "windDirection": "NW",
       "shortForecast": "Mostly Clear"
@@ -757,7 +687,7 @@
       "isDaytime": false,
       "tempF": 33,
       "popPct": 0,
-      "humidityPct": 82,
+      "humidityPct": 75,
       "windSpeed": "1 mph",
       "windDirection": "N",
       "shortForecast": "Mostly Clear"
@@ -765,9 +695,9 @@
     {
       "startTime": "2026-12-22T03:00:00-05:00",
       "isDaytime": false,
-      "tempF": 32,
+      "tempF": 33,
       "popPct": 0,
-      "humidityPct": 85,
+      "humidityPct": 75,
       "windSpeed": "1 mph",
       "windDirection": "N",
       "shortForecast": "Mostly Clear"
@@ -777,7 +707,7 @@
       "isDaytime": false,
       "tempF": 32,
       "popPct": 0,
-      "humidityPct": 85,
+      "humidityPct": 78,
       "windSpeed": "1 mph",
       "windDirection": "N",
       "shortForecast": "Mostly Clear"
@@ -785,9 +715,9 @@
     {
       "startTime": "2026-12-22T05:00:00-05:00",
       "isDaytime": false,
-      "tempF": 31,
+      "tempF": 32,
       "popPct": 0,
-      "humidityPct": 88,
+      "humidityPct": 78,
       "windSpeed": "1 mph",
       "windDirection": "NE",
       "shortForecast": "Mostly Clear"
@@ -795,19 +725,19 @@
     {
       "startTime": "2026-12-22T06:00:00-05:00",
       "isDaytime": true,
-      "tempF": 30,
+      "tempF": 31,
       "popPct": 0,
-      "humidityPct": 96,
+      "humidityPct": 81,
       "windSpeed": "2 mph",
-      "windDirection": "E",
-      "shortForecast": "Sunny"
+      "windDirection": "NE",
+      "shortForecast": "Mostly Sunny"
     },
     {
       "startTime": "2026-12-22T07:00:00-05:00",
       "isDaytime": true,
-      "tempF": 31,
+      "tempF": 32,
       "popPct": 0,
-      "humidityPct": 96,
+      "humidityPct": 81,
       "windSpeed": "2 mph",
       "windDirection": "E",
       "shortForecast": "Mostly Sunny"
@@ -815,9 +745,9 @@
     {
       "startTime": "2026-12-22T08:00:00-05:00",
       "isDaytime": true,
-      "tempF": 35,
+      "tempF": 36,
       "popPct": 0,
-      "humidityPct": 89,
+      "humidityPct": 75,
       "windSpeed": "3 mph",
       "windDirection": "E",
       "shortForecast": "Mostly Sunny"
@@ -825,9 +755,9 @@
     {
       "startTime": "2026-12-22T09:00:00-05:00",
       "isDaytime": true,
-      "tempF": 39,
+      "tempF": 40,
       "popPct": 0,
-      "humidityPct": 82,
+      "humidityPct": 70,
       "windSpeed": "3 mph",
       "windDirection": "E",
       "shortForecast": "Mostly Sunny"
@@ -837,17 +767,17 @@
       "isDaytime": true,
       "tempF": 44,
       "popPct": 0,
-      "humidityPct": 73,
+      "humidityPct": 65,
       "windSpeed": "5 mph",
-      "windDirection": "SE",
-      "shortForecast": "Sunny"
+      "windDirection": "E",
+      "shortForecast": "Mostly Sunny"
     },
     {
       "startTime": "2026-12-22T11:00:00-05:00",
       "isDaytime": true,
-      "tempF": 48,
+      "tempF": 47,
       "popPct": 0,
-      "humidityPct": 63,
+      "humidityPct": 58,
       "windSpeed": "6 mph",
       "windDirection": "SE",
       "shortForecast": "Mostly Sunny"
@@ -857,7 +787,7 @@
       "isDaytime": true,
       "tempF": 50,
       "popPct": 0,
-      "humidityPct": 58,
+      "humidityPct": 52,
       "windSpeed": "7 mph",
       "windDirection": "SE",
       "shortForecast": "Mostly Sunny"
@@ -865,9 +795,9 @@
     {
       "startTime": "2026-12-22T13:00:00-05:00",
       "isDaytime": true,
-      "tempF": 52,
+      "tempF": 51,
       "popPct": 0,
-      "humidityPct": 54,
+      "humidityPct": 50,
       "windSpeed": "8 mph",
       "windDirection": "SE",
       "shortForecast": "Mostly Sunny"
@@ -877,7 +807,7 @@
       "isDaytime": true,
       "tempF": 53,
       "popPct": 0,
-      "humidityPct": 52,
+      "humidityPct": 46,
       "windSpeed": "8 mph",
       "windDirection": "SE",
       "shortForecast": "Mostly Sunny"
@@ -887,7 +817,7 @@
       "isDaytime": true,
       "tempF": 53,
       "popPct": 0,
-      "humidityPct": 54,
+      "humidityPct": 48,
       "windSpeed": "8 mph",
       "windDirection": "SE",
       "shortForecast": "Mostly Sunny"
@@ -897,7 +827,7 @@
       "isDaytime": true,
       "tempF": 52,
       "popPct": 0,
-      "humidityPct": 56,
+      "humidityPct": 52,
       "windSpeed": "7 mph",
       "windDirection": "SE",
       "shortForecast": "Mostly Sunny"
@@ -905,10 +835,10 @@
     {
       "startTime": "2026-12-22T17:00:00-05:00",
       "isDaytime": true,
-      "tempF": 50,
+      "tempF": 51,
       "popPct": 0,
-      "humidityPct": 63,
-      "windSpeed": "6 mph",
+      "humidityPct": 56,
+      "windSpeed": "7 mph",
       "windDirection": "SE",
       "shortForecast": "Mostly Sunny"
     },
@@ -917,7 +847,7 @@
       "isDaytime": false,
       "tempF": 48,
       "popPct": 0,
-      "humidityPct": 68,
+      "humidityPct": 65,
       "windSpeed": "6 mph",
       "windDirection": "SE",
       "shortForecast": "Partly Cloudy"
@@ -925,12 +855,82 @@
     {
       "startTime": "2026-12-22T19:00:00-05:00",
       "isDaytime": false,
-      "tempF": 47,
+      "tempF": 46,
       "popPct": 1,
-      "humidityPct": 74,
+      "humidityPct": 73,
+      "windSpeed": "6 mph",
+      "windDirection": "SE",
+      "shortForecast": "Partly Cloudy"
+    },
+    {
+      "startTime": "2026-12-22T20:00:00-05:00",
+      "isDaytime": false,
+      "tempF": 45,
+      "popPct": 1,
+      "humidityPct": 79,
       "windSpeed": "5 mph",
       "windDirection": "SE",
       "shortForecast": "Partly Cloudy"
+    },
+    {
+      "startTime": "2026-12-22T21:00:00-05:00",
+      "isDaytime": false,
+      "tempF": 44,
+      "popPct": 1,
+      "humidityPct": 82,
+      "windSpeed": "5 mph",
+      "windDirection": "SE",
+      "shortForecast": "Partly Cloudy"
+    },
+    {
+      "startTime": "2026-12-22T22:00:00-05:00",
+      "isDaytime": false,
+      "tempF": 43,
+      "popPct": 1,
+      "humidityPct": 89,
+      "windSpeed": "3 mph",
+      "windDirection": "SE",
+      "shortForecast": "Partly Cloudy"
+    },
+    {
+      "startTime": "2026-12-22T23:00:00-05:00",
+      "isDaytime": false,
+      "tempF": 43,
+      "popPct": 1,
+      "humidityPct": 89,
+      "windSpeed": "2 mph",
+      "windDirection": "SE",
+      "shortForecast": "Mostly Cloudy"
+    },
+    {
+      "startTime": "2026-12-23T00:00:00-05:00",
+      "isDaytime": false,
+      "tempF": 43,
+      "popPct": 1,
+      "humidityPct": 93,
+      "windSpeed": "2 mph",
+      "windDirection": "SE",
+      "shortForecast": "Mostly Cloudy"
+    },
+    {
+      "startTime": "2026-12-23T01:00:00-05:00",
+      "isDaytime": false,
+      "tempF": 43,
+      "popPct": 8,
+      "humidityPct": 93,
+      "windSpeed": "2 mph",
+      "windDirection": "SE",
+      "shortForecast": "Mostly Cloudy"
+    },
+    {
+      "startTime": "2026-12-23T02:00:00-05:00",
+      "isDaytime": false,
+      "tempF": 43,
+      "popPct": 8,
+      "humidityPct": 96,
+      "windSpeed": "2 mph",
+      "windDirection": "SE",
+      "shortForecast": "Mostly Cloudy"
     }
   ],
   "radar": {
@@ -938,7 +938,7 @@
     "attributionText": "Weather data by RainViewer",
     "attributionUrl": "https://www.rainviewer.com",
     "available": true,
-    "generatedAt": "2026-12-20T01:55:23.000Z",
+    "generatedAt": "2026-12-20T08:15:23.000Z",
     "center": {
       "lat": 39.0545,
       "lon": -76.7152
@@ -956,37 +956,37 @@
     },
     "frames": [
       {
-        "time": "2026-12-20T01:00:00.000Z",
+        "time": "2026-12-20T07:20:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
         "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
       },
       {
-        "time": "2026-12-20T01:10:00.000Z",
+        "time": "2026-12-20T07:30:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
         "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
       },
       {
-        "time": "2026-12-20T01:20:00.000Z",
-        "coveragePct": 0,
-        "intensity": "moderate",
-        "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAdUlEQVR42u3QwQnCMABA0VwVcvDQDQLOpJKKRDRoaOmp6/fQFYSAvLfB/yEAAAAAAAAAAPxaeVyOreb0KtfoRget5tP0Gc/z9z64AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAu1bzwYVO3s9bXJeS/r1zA3CYC3Zt3M35AAAAAElFTkSuQmCC"
-      },
-      {
-        "time": "2026-12-20T01:30:00.000Z",
+        "time": "2026-12-20T07:40:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
         "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
       },
       {
-        "time": "2026-12-20T01:40:00.000Z",
+        "time": "2026-12-20T07:50:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
         "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
       },
       {
-        "time": "2026-12-20T01:50:00.000Z",
+        "time": "2026-12-20T08:00:00.000Z",
+        "coveragePct": 0,
+        "intensity": "none",
+        "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
+      },
+      {
+        "time": "2026-12-20T08:10:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
         "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
