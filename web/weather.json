@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T20:52:35.228Z",
-  "nwsUpdatedAt": "2026-12-22T20:52:35.228Z",
+  "updatedAt": "2026-12-23T01:26:56.874Z",
+  "nwsUpdatedAt": "2026-12-23T01:26:56.874Z",
   "location": {
     "zip": "21113",
     "city": "Odenton",
@@ -12,17 +12,17 @@
   },
   "alerts": [
     {
-      "id": "urn:oid:2.49.0.1.840.0.ecc6a4b43190dd45a34170b3e7aa074978a79afa.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.5fd62089b4edc66c332ffa02bbd6dbd2d8dd2910.001.1",
       "event": "Coastal Flood Watch",
       "severity": "Moderate",
       "urgency": "Future",
       "certainty": "Possible",
-      "headline": "Coastal Flood Watch issued December 22 at 12:55PM EST until December 24 at 10:00PM EST by NWS Baltimore MD/Washington DC",
-      "description": "* WHAT...One to two feet of inundation above ground level\npossible in low lying areas due to tidal flooding.\n\n* WHERE...Shoreline in Anne Arundel County.\n\n* WHEN...From late Wednesday night through Thursday evening,\nespecially around the time of high tide.\n\n* IMPACTS...At 3.5 feet, water reaches the floor of the Maritime\nMuseum in Annapolis, begins to cover Bowyer Road on the Naval\nAcademy campus, and numerous businesses on Dock Street are\nflooded, along with the City Dock parking lot. Bayside Beach\nbegins to flood around Harbor Rd and Lake Dr.\n\n* ADDITIONAL DETAILS...Tides up to 3 feet above normal. The next\nhigh tides at Annapolis U.S. Naval Academy are at 3:57 PM and\n3:09 AM.",
+      "headline": "Coastal Flood Watch issued December 22 at 7:19PM EST until December 24 at 10:00PM EST by NWS Baltimore MD/Washington DC",
+      "description": "* WHAT...Up to one foot of inundation above ground level\npossible in low lying areas due to tidal flooding.\n\n* WHERE...Shoreline in Anne Arundel County.\n\n* WHEN...From late Wednesday night through Thursday evening,\nespecially around the time of high tide.\n\n* IMPACTS...At 3.5 feet, water reaches the floor of the Maritime\nMuseum in Annapolis, begins to cover Bowyer Road on the Naval\nAcademy campus, and numerous businesses on Dock Street are\nflooded, along with the City Dock parking lot. Bayside Beach\nbegins to flood around Harbor Rd and Lake Dr.\n\n* ADDITIONAL DETAILS...Tides two and a half to three feet above\nnormal. The next high tide at Annapolis U.S. Naval Academy is at\n3:09 AM and 4:52 PM.",
       "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.",
-      "effective": "2026-12-22T12:55:00-05:00",
+      "effective": "2026-12-22T19:19:00-05:00",
       "onset": "2026-12-24T00:00:00-05:00",
-      "expires": "2026-12-22T21:00:00-05:00",
+      "expires": "2026-12-23T03:30:00-05:00",
       "ends": "2026-12-24T22:00:00-05:00",
       "areaDesc": "Anne Arundel",
       "senderName": "NWS Baltimore MD/Washington DC"
@@ -31,45 +31,32 @@
   "current": {
     "stationId": "KBWI",
     "stationName": "Baltimore, Baltimore-Washington International Airport",
-    "observedAt": "2026-12-22T20:30:00+00:00",
+    "observedAt": "2026-12-23T01:05:00+00:00",
     "description": "Clear",
-    "tempF": 50,
-    "feelsLikeF": 50,
-    "dewpointF": 19.4,
-    "humidityPct": 30,
-    "windMph": 9,
+    "tempF": 39.2,
+    "feelsLikeF": 34.2,
+    "dewpointF": 26.6,
+    "humidityPct": 60,
+    "windMph": 7,
     "windGustMph": null,
-    "windDir": "ESE",
-    "windDeg": 120,
-    "pressureInHg": 30.24,
+    "windDir": "E",
+    "windDeg": 90,
+    "pressureInHg": 30.26,
     "visibilityMi": 10
   },
   "forecast": [
     {
-      "name": "This Afternoon",
-      "startTime": "2026-12-22T15:00:00-05:00",
-      "endTime": "2026-12-22T18:00:00-05:00",
-      "isDaytime": true,
-      "tempF": 52,
-      "tempTrend": null,
-      "popPct": 0,
-      "windSpeed": "7 mph",
-      "windDirection": "SE",
-      "shortForecast": "Mostly Sunny",
-      "detailedForecast": "Mostly sunny. High near 52, with temperatures falling to around 46 in the afternoon. Southeast wind around 7 mph."
-    },
-    {
       "name": "Tonight",
-      "startTime": "2026-12-22T18:00:00-05:00",
+      "startTime": "2026-12-22T20:00:00-05:00",
       "endTime": "2026-12-23T06:00:00-05:00",
       "isDaytime": false,
       "tempF": 38,
       "tempTrend": null,
       "popPct": 3,
-      "windSpeed": "5 mph",
+      "windSpeed": "3 mph",
       "windDirection": "E",
       "shortForecast": "Partly Cloudy",
-      "detailedForecast": "Partly cloudy. Low around 38, with temperatures rising to around 44 overnight. East wind around 5 mph."
+      "detailedForecast": "Partly cloudy. Low around 38, with temperatures rising to around 44 overnight. East wind around 3 mph."
     },
     {
       "name": "Wednesday",
@@ -108,7 +95,7 @@
       "windSpeed": "8 to 16 mph",
       "windDirection": "S",
       "shortForecast": "Rain",
-      "detailedForecast": "Rain and a slight chance of thunderstorms. Cloudy, with a high near 68. South wind 8 to 16 mph, with gusts as high as 30 mph. Chance of precipitation is 100%."
+      "detailedForecast": "Rain and a slight chance of thunderstorms. Cloudy, with a high near 68. South wind 8 to 16 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible."
     },
     {
       "name": "Thursday Night",
@@ -121,7 +108,7 @@
       "windSpeed": "7 to 12 mph",
       "windDirection": "W",
       "shortForecast": "Light Rain",
-      "detailedForecast": "Rain before 4am, then rain and snow likely. Mostly cloudy, with a low around 29. Chance of precipitation is 100%. Little or no snow accumulation expected."
+      "detailedForecast": "Rain before 4am, then rain and snow likely. Mostly cloudy, with a low around 29. West wind 7 to 12 mph, with gusts as high as 21 mph. Chance of precipitation is 100%. Little or no snow accumulation expected."
     },
     {
       "name": "Christmas Day",
@@ -225,60 +212,23 @@
       "windSpeed": "7 to 13 mph",
       "windDirection": "NW",
       "shortForecast": "Slight Chance Rain And Snow",
-      "detailedForecast": "A slight chance of rain and snow. Partly cloudy, with a low around 31."
+      "detailedForecast": "A slight chance of rain and snow. Partly cloudy, with a low around 31. Chance of precipitation is 20%."
+    },
+    {
+      "name": "Tuesday",
+      "startTime": "2026-12-29T06:00:00-05:00",
+      "endTime": "2026-12-29T18:00:00-05:00",
+      "isDaytime": true,
+      "tempF": 46,
+      "tempTrend": null,
+      "popPct": 17,
+      "windSpeed": "10 mph",
+      "windDirection": "NW",
+      "shortForecast": "Slight Chance Rain And Snow then Mostly Sunny",
+      "detailedForecast": "A slight chance of rain and snow before 7am. Mostly sunny, with a high near 46."
     }
   ],
   "hourly": [
-    {
-      "startTime": "2026-12-22T15:00:00-05:00",
-      "isDaytime": true,
-      "tempF": 51,
-      "popPct": 0,
-      "humidityPct": 36,
-      "windSpeed": "7 mph",
-      "windDirection": "SE",
-      "shortForecast": "Partly Sunny"
-    },
-    {
-      "startTime": "2026-12-22T16:00:00-05:00",
-      "isDaytime": true,
-      "tempF": 49,
-      "popPct": 0,
-      "humidityPct": 39,
-      "windSpeed": "6 mph",
-      "windDirection": "SE",
-      "shortForecast": "Partly Sunny"
-    },
-    {
-      "startTime": "2026-12-22T17:00:00-05:00",
-      "isDaytime": true,
-      "tempF": 46,
-      "popPct": 0,
-      "humidityPct": 49,
-      "windSpeed": "6 mph",
-      "windDirection": "SE",
-      "shortForecast": "Sunny"
-    },
-    {
-      "startTime": "2026-12-22T18:00:00-05:00",
-      "isDaytime": false,
-      "tempF": 44,
-      "popPct": 0,
-      "humidityPct": 57,
-      "windSpeed": "5 mph",
-      "windDirection": "SE",
-      "shortForecast": "Clear"
-    },
-    {
-      "startTime": "2026-12-22T19:00:00-05:00",
-      "isDaytime": false,
-      "tempF": 42,
-      "popPct": 0,
-      "humidityPct": 67,
-      "windSpeed": "3 mph",
-      "windDirection": "SE",
-      "shortForecast": "Clear"
-    },
     {
       "startTime": "2026-12-22T20:00:00-05:00",
       "isDaytime": false,
@@ -948,6 +898,56 @@
       "windSpeed": "15 mph",
       "windDirection": "W",
       "shortForecast": "Sunny"
+    },
+    {
+      "startTime": "2026-12-25T15:00:00-05:00",
+      "isDaytime": true,
+      "tempF": 41,
+      "popPct": 0,
+      "humidityPct": 39,
+      "windSpeed": "14 mph",
+      "windDirection": "W",
+      "shortForecast": "Sunny"
+    },
+    {
+      "startTime": "2026-12-25T16:00:00-05:00",
+      "isDaytime": true,
+      "tempF": 41,
+      "popPct": 0,
+      "humidityPct": 37,
+      "windSpeed": "12 mph",
+      "windDirection": "W",
+      "shortForecast": "Sunny"
+    },
+    {
+      "startTime": "2026-12-25T17:00:00-05:00",
+      "isDaytime": true,
+      "tempF": 40,
+      "popPct": 0,
+      "humidityPct": 41,
+      "windSpeed": "10 mph",
+      "windDirection": "W",
+      "shortForecast": "Sunny"
+    },
+    {
+      "startTime": "2026-12-25T18:00:00-05:00",
+      "isDaytime": false,
+      "tempF": 39,
+      "popPct": 0,
+      "humidityPct": 44,
+      "windSpeed": "8 mph",
+      "windDirection": "W",
+      "shortForecast": "Mostly Clear"
+    },
+    {
+      "startTime": "2026-12-25T19:00:00-05:00",
+      "isDaytime": false,
+      "tempF": 40,
+      "popPct": 0,
+      "humidityPct": 44,
+      "windSpeed": "7 mph",
+      "windDirection": "W",
+      "shortForecast": "Mostly Clear"
     }
   ],
   "radar": {
@@ -955,7 +955,7 @@
     "attributionText": "Weather data by RainViewer",
     "attributionUrl": "https://www.rainviewer.com",
     "available": true,
-    "generatedAt": "2026-12-22T20:50:25.000Z",
+    "generatedAt": "2026-12-23T01:25:27.000Z",
     "center": {
       "lat": 39.0545,
       "lon": -76.7152
@@ -973,37 +973,37 @@
     },
     "frames": [
       {
-        "time": "2026-12-22T20:00:00.000Z",
+        "time": "2026-12-23T00:30:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
         "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
       },
       {
-        "time": "2026-12-22T20:10:00.000Z",
+        "time": "2026-12-23T00:40:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
         "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
       },
       {
-        "time": "2026-12-22T20:20:00.000Z",
+        "time": "2026-12-23T00:50:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
         "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
       },
       {
-        "time": "2026-12-22T20:30:00.000Z",
+        "time": "2026-12-23T01:00:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
         "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
       },
       {
-        "time": "2026-12-22T20:40:00.000Z",
+        "time": "2026-12-23T01:10:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
         "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
       },
       {
-        "time": "2026-12-22T20:50:00.000Z",
+        "time": "2026-12-23T01:20:00.000Z",
         "coveragePct": 0,
         "intensity": "none",
         "imageDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAO0lEQVR42u3BMQEAAADCoPVPbQhfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgNcAkGAAAXyEu2cAAAAASUVORK5CYII="
