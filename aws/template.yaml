@@ -1,0 +1,248 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >
+  Standalone AWS stack for sigfriedjk/weather-21113. Runs a zero-dependency
+  Node.js 22 Lambda on an EventBridge Scheduler cadence and pushes
+  web/weather.json to GitHub via the Contents API to trigger GitHub Pages.
+  Completely independent of any other weather stack.
+
+Parameters:
+  GitHubRepo:
+    Type: String
+    Default: sigfriedjk/weather-21113
+    AllowedPattern: "^[^/\\s]+/[^/\\s]+$"
+    Description: Target GitHub repository in owner/repo format.
+
+  GitHubBranch:
+    Type: String
+    Default: main
+    Description: Branch to update with weather.json commits.
+
+  GitHubFilePath:
+    Type: String
+    Default: web/weather.json
+    Description: Repository file path updated via the GitHub Contents API.
+
+  GitHubToken:
+    Type: String
+    NoEcho: true
+    Default: ""
+    Description: >
+      Fine-grained GitHub PAT with Contents: Read and write scoped only to
+      GitHubRepo. Leave blank to deploy with the schedule paused.
+
+  ScheduleExpression:
+    Type: String
+    Default: "rate(10 minutes)"
+    Description: EventBridge Scheduler expression (for example, rate(10 minutes) or rate(15 minutes)).
+
+  TargetLat:
+    Type: String
+    Default: "39.0545"
+    Description: Target latitude passed to scripts/fetch-weather.mjs.
+
+  TargetLon:
+    Type: String
+    Default: "-76.7152"
+    Description: Target longitude passed to scripts/fetch-weather.mjs.
+
+  TargetZip:
+    Type: String
+    Default: "21113"
+    Description: Display ZIP code passed to scripts/fetch-weather.mjs.
+
+  RadarRadiusMi:
+    Type: String
+    Default: "20"
+    Description: Precipitation radar coverage radius in miles.
+
+  NwsUserAgent:
+    Type: String
+    Default: "(weather-21113, https://github.com/sigfriedjk/weather-21113)"
+    Description: User-Agent header sent to api.weather.gov, api.rainviewer.com, and api.github.com.
+
+  LambdaCodeS3Bucket:
+    Type: String
+    Default: ""
+    Description: >
+      Optional existing S3 bucket containing the Lambda deployment zip. Leave
+      blank to create a dedicated private artifact bucket in this stack.
+
+  LambdaCodeS3Key:
+    Type: String
+    Default: ""
+    Description: >
+      S3 key for the packaged zip (aws/lambda.mjs, scripts/fetch-weather.mjs,
+      package.json). Leave blank during initial stack creation to deploy a
+      placeholder and keep the schedule paused until code is uploaded.
+
+Conditions:
+  CreateArtifactBucket: !Equals [!Ref LambdaCodeS3Bucket, ""]
+  HasLambdaCodeS3Key: !Not [!Equals [!Ref LambdaCodeS3Key, ""]]
+  EnableSchedule: !And
+    - !Not [!Equals [!Ref GitHubToken, ""]]
+    - !Not [!Equals [!Ref LambdaCodeS3Key, ""]]
+
+Resources:
+  ArtifactBucket:
+    Type: AWS::S3::Bucket
+    Condition: CreateArtifactBucket
+    Properties:
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      OwnershipControls:
+        Rules:
+          - ObjectOwnership: BucketOwnerEnforced
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+
+  ArtifactBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Condition: CreateArtifactBucket
+    Properties:
+      Bucket: !Ref ArtifactBucket
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: DenyInsecureTransport
+            Effect: Deny
+            Principal: "*"
+            Action: "s3:*"
+            Resource:
+              - !GetAtt ArtifactBucket.Arn
+              - !Sub "${ArtifactBucket.Arn}/*"
+            Condition:
+              Bool:
+                aws:SecureTransport: false
+
+  UpdaterLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub "/aws/lambda/${AWS::StackName}-updater"
+      RetentionInDays: 14
+
+  UpdaterLambdaRole:
+    Type: AWS::IAM::Role
+    Properties:
+      Description: Execution role for the weather-21113 GitHub updater Lambda (CloudWatch Logs only).
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: lambda.amazonaws.com
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: CloudWatchLogsWriteOnly
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action:
+                  - logs:CreateLogGroup
+                  - logs:CreateLogStream
+                  - logs:PutLogEvents
+                Resource:
+                  - !Sub "arn:${AWS::Partition}:logs:${AWS::Region}:${AWS::AccountId}:log-group:/aws/lambda/${AWS::StackName}-updater:*"
+
+  UpdaterFunction:
+    Type: AWS::Lambda::Function
+    DependsOn: UpdaterLogGroup
+    Properties:
+      FunctionName: !Sub "${AWS::StackName}-updater"
+      Description: Fetches NWS + RainViewer data for weather-21113 and pushes web/weather.json to GitHub.
+      Runtime: nodejs22.x
+      Architectures:
+        - arm64
+      Handler: !If
+        - HasLambdaCodeS3Key
+        - aws/lambda.handler
+        - index.handler
+      Timeout: 30
+      MemorySize: 256
+      Role: !GetAtt UpdaterLambdaRole.Arn
+      Code: !If
+        - HasLambdaCodeS3Key
+        - S3Bucket: !If [CreateArtifactBucket, !Ref ArtifactBucket, !Ref LambdaCodeS3Bucket]
+          S3Key: !Ref LambdaCodeS3Key
+        - ZipFile: |
+            exports.handler = async () => ({
+              statusCode: 200,
+              skipped: true,
+              reason: "Upload deployment zip and set LambdaCodeS3Key to activate."
+            });
+      Environment:
+        Variables:
+          TARGET_LAT: !Ref TargetLat
+          TARGET_LON: !Ref TargetLon
+          TARGET_ZIP: !Ref TargetZip
+          RADAR_RADIUS_MI: !Ref RadarRadiusMi
+          NWS_USER_AGENT: !Ref NwsUserAgent
+          GITHUB_REPO: !Ref GitHubRepo
+          GITHUB_BRANCH: !Ref GitHubBranch
+          GITHUB_FILE_PATH: !Ref GitHubFilePath
+          GITHUB_TOKEN: !Ref GitHubToken
+
+  SchedulerRole:
+    Type: AWS::IAM::Role
+    Properties:
+      Description: Allows EventBridge Scheduler to invoke only the weather-21113 updater Lambda.
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: scheduler.amazonaws.com
+            Action: sts:AssumeRole
+            Condition:
+              StringEquals:
+                aws:SourceAccount: !Ref "AWS::AccountId"
+      Policies:
+        - PolicyName: InvokeUpdaterLambdaOnly
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action:
+                  - lambda:InvokeFunction
+                Resource:
+                  - !GetAtt UpdaterFunction.Arn
+                  - !Sub "${UpdaterFunction.Arn}:*"
+
+  UpdateSchedule:
+    Type: AWS::Scheduler::Schedule
+    Properties:
+      Name: !Sub "${AWS::StackName}-schedule"
+      Description: Triggers weather-21113 updater Lambda on schedule.
+      ScheduleExpression: !Ref ScheduleExpression
+      State: !If [EnableSchedule, "ENABLED", "DISABLED"]
+      FlexibleTimeWindow:
+        Mode: FLEXIBLE
+        MaximumWindowInMinutes: 2
+      Target:
+        Arn: !GetAtt UpdaterFunction.Arn
+        RoleArn: !GetAtt SchedulerRole.Arn
+        RetryPolicy:
+          MaximumEventAgeInSeconds: 600
+          MaximumRetryAttempts: 2
+
+Outputs:
+  ArtifactBucketName:
+    Description: S3 bucket for Lambda deployment zips.
+    Value: !If [CreateArtifactBucket, !Ref ArtifactBucket, !Ref LambdaCodeS3Bucket]
+
+  UpdaterFunctionName:
+    Description: Lambda function name for manual invocation and logs.
+    Value: !Ref UpdaterFunction
+
+  ScheduleName:
+    Description: EventBridge Scheduler schedule name.
+    Value: !Ref UpdateSchedule
+
+  ScheduleState:
+    Description: Enabled only once both LambdaCodeS3Key and GitHubToken are set.
+    Value: !If [EnableSchedule, "ENABLED", "DISABLED"]

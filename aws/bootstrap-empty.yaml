@@ -1,0 +1,5 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: Empty bootstrap stack for weather-21113-updater (no IAM resources).
+Resources:
+  BootstrapPlaceholder:
+    Type: AWS::CloudFormation::WaitConditionHandle
